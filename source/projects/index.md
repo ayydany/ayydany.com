@@ -7,6 +7,9 @@ A collection of experiments, tools, and visual projects I've built over the year
 
 ### Open Source
 - **[Cactus Catppuccin](https://github.com/ayydany/hexo-theme-cactus-catppuccin)**: A personal Hexo theme fork with Catppuccin Mocha colors and custom UI components.
+
+### Web Apps
+- **[Kinpool](https://kinpool.ayydany.com/)**: Find the co-op games your Steam family can play tonight. It pools everyone's libraries and counts every copy, so you know who can play with whom.
 - **[Wayfinder](https://wayfinder.ayydany.com/)**: A work-in-progress one-stop finder for the best deals.
 
 ### Data & Visualization
@@ -15,9 +18,6 @@ A collection of experiments, tools, and visual projects I've built over the year
 
 ### Automation & Bots
 - **[Grand Hero Farmer](https://github.com/DanyBoss/GrandHeroFarmer)**: Conquer resource farming at lightning speed with this bot application - it's faster than light!
-
-### Web Apps
-- **[Kinpool](https://kinpool.ayydany.com/)**: Find the co-op games your Steam family can play tonight. It pools everyone's libraries and counts every copy, so you know who can play with whom.
 
 ### UI & Mini-Projects
 - **[ubiquitous](https://ubiquitous.ayydany.com/)**: Minimalism meets functionality in this clean and efficient startpage design. Get organized in style.

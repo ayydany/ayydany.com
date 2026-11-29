@@ -1,5 +1,10 @@
 [
     {
+        "name":"Kinpool",
+        "url":"https://kinpool.ayydany.com/",
+        "desc":"Find the co-op games your Steam family can play tonight. It pools everyone's libraries and counts every copy, so you know who can play with whom."
+    },
+    {
        "name":"Wayfinder",
        "url":"https://wayfinder.ayydany.com/",
        "desc":"A work-in-progress one-stop finder for the best deals."
