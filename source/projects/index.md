@@ -16,6 +16,9 @@ A collection of experiments, tools, and visual projects I've built over the year
 ### Automation & Bots
 - **[Grand Hero Farmer](https://github.com/DanyBoss/GrandHeroFarmer)**: Conquer resource farming at lightning speed with this bot application - it's faster than light!
 
+### Web Apps
+- **[Kinpool](https://kinpool.ayydany.com/)**: Find the co-op games your Steam family can play tonight. It pools everyone's libraries and counts every copy, so you know who can play with whom.
+
 ### UI & Mini-Projects
 - **[ubiquitous](https://ubiquitous.ayydany.com/)**: Minimalism meets functionality in this clean and efficient startpage design. Get organized in style.
 - **[thankful](https://thankful.ayydany.com/)**: Say "thanks" and find what you need with a smile! This cute startpage boasts a "smartish" searchbar for effortless browsing.
