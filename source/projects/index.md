@@ -10,7 +10,7 @@ A collection of experiments, tools, and visual projects I've built over the year
 
 ### Web Apps
 - **[Kinpool](https://kinpool.ayydany.com/)**: Find the co-op games your Steam family can play tonight. It pools everyone's libraries and counts every copy, so you know who can play with whom.
-- **[Wayfinder](https://wayfinder.ayydany.com/)**: A work-in-progress one-stop finder for the best deals.
+- **[Wayfinder](https://wayfinder.ayydany.com/)**: See which cashback and shopping-benefit programmes list a shop before you buy, comparing multiple suppliers in one place. Portugal first.
 
 ### Data & Visualization
 - **[Olympics](https://olympics.ayydany.com/)**: Dive into Olympic history and trends with an interactive D3.js visualization, exploring medals, countries, and more.
