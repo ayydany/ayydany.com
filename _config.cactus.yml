@@ -70,6 +70,14 @@ post:
   sidebar_open: false
   show_reading_time: true
 
+# Show "Daniel Carmo // ayydany" in the header.
+header:
+  author_first: true
+
+# The header already has the menu.
+footer:
+  show_nav: false
+
 # Customize the copyright years
 # Note: if start_year/end_year not provided, will use current year.
 copyright:
