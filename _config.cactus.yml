@@ -67,6 +67,8 @@ archive:
 post:
   show_updated: false
   sidebar_position: left
+  sidebar_open: false
+  show_reading_time: true
 
 # Customize the copyright years
 # Note: if start_year/end_year not provided, will use current year.
