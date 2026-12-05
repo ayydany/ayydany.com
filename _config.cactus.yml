@@ -97,7 +97,7 @@ copyright:
 #   - gravatar: whether to use your Gravatar as the logo
 #   - grayout: whether to enable a hover effect on the logo
 logo:
-  enabled: true
+  enabled: false
   width: 50
   height: 50
   url: /assets/logo.png
@@ -153,6 +153,7 @@ profile_page:
     _thousands of TPS_, shape the React/Vite tooling our teams depend on, and
     recharge with **calisthenics**, café crawls, and co-op RPG sessions.
   avatar:
+    enabled: false
     url: /assets/logo.png
     gravatar: false
   links:
