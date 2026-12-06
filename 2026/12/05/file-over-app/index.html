@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+  <!-- so meta -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="HandheldFriendly" content="True" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=5"
+  />
+  <meta name="description" content="In the first part of my Obsidian series I mentioned file over app in one paragraph and said I follow it fully. It deserves more than a paragraph, and “fully” deserves a closer look. The idea isn’t min">
+<meta property="og:type" content="article">
+<meta property="og:title" content="File Over App (and the Apps I Keep Building Anyway)">
+<meta property="og:url" content="https://ayydany.com/2026/12/05/file-over-app/index.html">
+<meta property="og:site_name" content="ayydany">
+<meta property="og:description" content="In the first part of my Obsidian series I mentioned file over app in one paragraph and said I follow it fully. It deserves more than a paragraph, and “fully” deserves a closer look. The idea isn’t min">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-05T10:10:05.000Z">
+<meta property="article:modified_time" content="2026-12-06T20:57:55.672Z">
+<meta property="article:author" content="ayydany">
+<meta property="article:tag" content="dotfiles">
+<meta property="article:tag" content="obsidian">
+<meta property="article:tag" content="thoughts">
+<meta name="twitter:card" content="summary">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <link rel="shortcut icon" href="/assets/favicon.ico" />
+  
+  <link rel="icon" href="/assets/favicon-192x192.png" type="image/png" sizes="192x192" />
+  
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" sizes="180x180" />
+  
+  <!-- title -->
+  
+  <title>ayydany // File Over App (and the Apps I Keep Building Anyway)</title>
+  <!-- async scripts -->
+  <!-- Google Analytics -->
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-119587985-1"></script>
+  <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'UA-119587985-1');
+  </script>
+
+ <!-- Umami Analytics -->
+
+
+  <!-- styles -->
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  <!-- persian styles -->
+  
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Outfit:wght@100..900&family=Recursive:wght@300..1000&display=swap"
+    rel="stylesheet"
+  />
+  <!-- rss -->
+  
+  <!-- mathjax -->
+  
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+<body class="max-width mx-auto px3 ltr" data-copy-label="Copy to clipboard!" data-copied-label="Copied!">
+    
+    
+    
+      <div id="header-post" data-closed class="sidebar-left">
+  <a id="menu-icon" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
+  <a id="menu-icon-tablet" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
+  <a id="top-icon-tablet" href="#" aria-label="Top" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');" style="display:none;"><i class="fa-solid fa-chevron-up fa-lg"></i></a>
+  <span id="menu">
+    <span id="nav">
+      <ul>
+        
+  <li><a href="/">Home</a></li>
+
+  <li><a href="/projects/">Projects</a></li>
+
+  <li><a href="/writing/">Writing</a></li>
+
+  <li><a href="/about/">About</a></li>
+
+
+      </ul>
+    </span>
+    <br/>
+    <span id="actions">
+      <ul>
+        
+        
+        <li><a class="icon" aria-label="Previous post" href="/2026/11/12/how-i-use-obsidian-part-1/"><i class="fa-solid fa-chevron-left" aria-hidden="true" onmouseover="$('#i-prev').toggle();" onmouseout="$('#i-prev').toggle();"></i></a></li>
+        
+        
+        <li><a class="icon" aria-label="Back to top" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up" aria-hidden="true" onmouseover="$('#i-top').toggle();" onmouseout="$('#i-top').toggle();"></i></a></li>
+      </ul>
+      <span id="i-prev" class="info" style="display:none;">Previous post</span>
+      <span id="i-next" class="info" style="display:none;">Next post</span>
+      <span id="i-top" class="info" style="display:none;">Back to top</span>
+    </span>
+    <br/>
+    
+    
+      <div id="toc">
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#The-idea"><span class="toc-number">1.</span> <span class="toc-text">The idea</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#My-version"><span class="toc-number">2.</span> <span class="toc-text">My version</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#The-delete-test"><span class="toc-number">3.</span> <span class="toc-text">The delete test</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#It-isn%E2%80%99t-only-notes"><span class="toc-number">4.</span> <span class="toc-text">It isn’t only notes</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Where-I-cheat"><span class="toc-number">5.</span> <span class="toc-text">Where I cheat</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#What-I-ask-before-adopting-a-tool"><span class="toc-number">6.</span> <span class="toc-text">What I ask before adopting a tool</span></a></li></ol>
+      </div>
+    
+  </span>
+</div>
+
+    
+    <div class="content index py4 ">
+        
+        <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header>
+    
+    <h1 class="posttitle p-name" itemprop="name headline">
+        File Over App (and the Apps I Keep Building Anyway)
+    </h1>
+
+
+
+    <div class="meta">
+      <span class="author p-author h-card" itemprop="author" itemscope itemtype="http://schema.org/Person">
+        <span class="p-name" itemprop="name">ayydany</span>
+      </span>
+      
+    <div class="postdate">
+      
+        <time datetime="2026-12-05T10:10:05.000Z" class="dt-published" itemprop="datePublished">05/12/2026</time>
+        
+      
+    </div>
+
+
+      
+  
+    <div class="article-reading-time">
+      4 min read
+    </div>
+
+
+      
+
+      
+    <div class="article-tag">
+        <i class="fa-solid fa-tag"></i>
+        <a class="p-category" href="/tags/dotfiles/" rel="tag">dotfiles</a>, <a class="p-category" href="/tags/obsidian/" rel="tag">obsidian</a>, <a class="p-category" href="/tags/thoughts/" rel="tag">thoughts</a>
+    </div>
+
+
+    </div>
+  </header>
+  
+
+  <div class="content e-content" itemprop="articleBody">
+    <p>In <a href="/2026/11/12/how-i-use-obsidian-part-1/" title="How I Use Obsidian, Part 1: Where Everything Lives">the first part of my Obsidian series</a> I mentioned file over app in one paragraph and said I follow it fully. It deserves more than a paragraph, and “fully” deserves a closer look.</p>
+<p>The idea isn’t mine. It comes from <a target="_blank" rel="noopener" href="https://stephango.com/">Steph Ango</a>, who helps make Obsidian, in a short essay called <a target="_blank" rel="noopener" href="https://stephango.com/file-over-app">File over app</a>. It takes about a minute to read, so go do that. I’ll wait.</p>
+<h2 id="The-idea"><a href="#The-idea" class="headerlink" title="The idea"></a>The idea</h2><p>If you want the things you make to last, they have to be files you control, in formats that are easy to retrieve and read. Apps come and go. In Ango’s words, “Apps are ephemeral, but your files have a chance to last.”</p>
+<p>The essay reaches for hieroglyphs: what was carved matters far more than the chisel. It also applies the rule to Obsidian itself. Ango calls it a delusion to think the app will last forever, and says the plain text files are the part designed to last. I like a philosophy that is willing to bury its own author’s product.</p>
+<p>It is also a request to the people who make tools: accept that your software is temporary, and let people own their data.</p>
+<h2 id="My-version"><a href="#My-version" class="headerlink" title="My version"></a>My version</h2><p>My twist is less noble. I love apps. I love dashboards, automations and scripts that fill things in for me. I am never going to sit in front of a folder of bare text files, feeling pure.</p>
+<p>So the way I read it is “file <em>under</em> app”. Build whatever you like on top, as long as the thing underneath still makes sense after you delete everything above it.</p>
+<h2 id="The-delete-test"><a href="#The-delete-test" class="headerlink" title="The delete test"></a>The delete test</h2><p>Imagine the app disappears tonight. What can I still read tomorrow?</p>
+<p>My game notes are the easy case. Each one is a Markdown file with frontmatter:</p>
+<figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">title:</span> <span class="string">&quot;RoboCop: Rogue City - Unfinished Business&quot;</span></span><br><span class="line"><span class="attr">developer:</span> <span class="string">&quot;Teyon&quot;</span></span><br><span class="line"><span class="attr">playing_status:</span> <span class="string">playing</span></span><br><span class="line"><span class="attr">start_date:</span> <span class="number">2026-11-11</span></span><br><span class="line"><span class="attr">playtime_hours:</span> <span class="number">1.7</span></span><br></pre></td></tr></table></figure>
+
+<p>Any text editor opens that, and you don’t need a manual to guess what <code>playtime_hours</code> means.</p>
+<p>The dashboards on top are another story. They are built with DataviewJS and Bases, and without Obsidian they stop being dashboards. I’d lose the cards, the tables and a fair number of evenings. I would not lose a single game, date or rating, because none of them live in the dashboard.</p>
+<p>That’s the line I care about. A view can be disposable. The data can’t.</p>
+<h2 id="It-isn’t-only-notes"><a href="#It-isn’t-only-notes" class="headerlink" title="It isn’t only notes"></a>It isn’t only notes</h2><p>I <a href="/2026/07/28/my-dotfiles-outgrew-gnu-stow/" title="My dotfiles outgrew GNU Stow">moved my dotfiles from GNU Stow to chezmoi</a> this year. I had built a Python installer around Stow, and the migration made it obsolete. The <code>.zshrc</code>, the Kitty config and the Neovim files came along, because they were ordinary text in a Git repository. Some picked up chezmoi’s naming and templating on the way, which is a small tie to the new tool that I accepted knowingly.</p>
+<p>This blog works the same way. I write each post as a note in my vault, a script copies it into the site, and <a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a> turns it into pages. If Hexo goes away, I have a folder of Markdown and a weekend project.</p>
+<h2 id="Where-I-cheat"><a href="#Where-I-cheat" class="headerlink" title="Where I cheat"></a>Where I cheat</h2><p>Plain files don’t make you immune.</p>
+<p>Obsidian’s <code>[[wikilinks]]</code> and image embeds aren’t standard Markdown, which is why my sync script has to translate them before the site understands them. My frontmatter only means something consistent if I keep the property names consistent. And a DataviewJS script is a plain text file too, but being able to read it in 2060 is very different from being able to run it.</p>
+<p>So “it’s all text” is where the question starts. The better one is whether the text still makes sense by itself.</p>
+<h2 id="What-I-ask-before-adopting-a-tool"><a href="#What-I-ask-before-adopting-a-tool" class="headerlink" title="What I ask before adopting a tool"></a>What I ask before adopting a tool</h2><ul>
+<li>Where does my data actually live?</li>
+<li>Can I open it with something else?</li>
+<li>If the tool vanishes, do I lose information or only convenience?</li>
+</ul>
+<p>Losing convenience is annoying. I can rebuild it, and knowing me, I’d enjoy that far too much. Lost information stays lost.</p>
+<p>Read <a target="_blank" rel="noopener" href="https://stephango.com/file-over-app">Ango’s essay</a>. Then pick the app you’d miss most and run the delete test on it.</p>
+
+  </div>
+</article>
+
+
+
+        
+          <div id="footer-post-container">
+  <div id="footer-post">
+
+    <div id="nav-footer" style="display: none">
+      <ul>
+        
+  <li><a href="/">Home</a></li>
+
+  <li><a href="/projects/">Projects</a></li>
+
+  <li><a href="/writing/">Writing</a></li>
+
+  <li><a href="/about/">About</a></li>
+
+
+      </ul>
+    </div>
+
+    
+    
+      <div id="toc-footer" style="display: none">
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#The-idea"><span class="toc-number">1.</span> <span class="toc-text">The idea</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#My-version"><span class="toc-number">2.</span> <span class="toc-text">My version</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#The-delete-test"><span class="toc-number">3.</span> <span class="toc-text">The delete test</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#It-isn%E2%80%99t-only-notes"><span class="toc-number">4.</span> <span class="toc-text">It isn’t only notes</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Where-I-cheat"><span class="toc-number">5.</span> <span class="toc-text">Where I cheat</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#What-I-ask-before-adopting-a-tool"><span class="toc-number">6.</span> <span class="toc-text">What I ask before adopting a tool</span></a></li></ol>
+      </div>
+    
+
+    <div id="actions-footer">
+        <a id="menu" class="icon" href="#" onclick="$('#nav-footer').toggle();return false;"><i class="fa-solid fa-bars fa-lg" aria-hidden="true"></i> Menu</a>
+        
+          <a id="toc" class="icon" href="#" onclick="$('#toc-footer').toggle();return false;"><i class="fa-solid fa-list fa-lg" aria-hidden="true"></i> TOC</a>
+        
+        <a id="top" style="display:none" class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up fa-lg" aria-hidden="true"></i> Top</a>
+    </div>
+
+  </div>
+</div>
+
+        
+        
+          <footer id="footer">
+  <div class="footer-left">
+    Copyright &copy;
+    
+    
+    2019-2026
+    ayydany
+  </div>
+  
+</footer>
+
+        
+    </div>
+    <!-- styles -->
+
+
+ 
+  <link
+    rel="preload"
+    href="/lib/font-awesome/css/all.min.css"
+    as="style"
+    onload="this.onload=null;this.rel='stylesheet'"
+  />
+  <noscript
+    ><link
+      rel="stylesheet"
+      href="/lib/font-awesome/css/all.min.css"
+  /></noscript>
+
+
+    <!-- jquery -->
+
+  
+<script src="/lib/jquery/jquery.min.js"></script>
+
+
+
+
+
+<!-- clipboard -->
+
+  
+    
+<script src="/lib/clipboard/clipboard.min.js"></script>
+
+  
+
+
+<script src="/js/main.js"></script>
+
+<!-- search -->
+
+<!-- Baidu Analytics -->
+
+<!-- Cloudflare Analytics -->
+
+<!-- Disqus Comments -->
+
+<!-- utterances Comments -->
+
+
+</body>
+</html>
