@@ -5,6 +5,11 @@
         "desc":"Find the co-op games your Steam family can play tonight. It pools everyone's libraries and counts every copy, so you know who can play with whom."
     },
     {
+        "name":"Umbra",
+        "url":"https://umbra.ayydany.com/",
+        "desc":"Endless ambient soundscapes that play in your browser: a wizard in a dungeon, a boat above black water. Sounds are synthesized live, so nothing loops the same way twice."
+    },
+    {
        "name":"Wayfinder",
        "url":"https://wayfinder.ayydany.com/",
        "desc":"See which cashback and shopping-benefit programmes list a shop before you buy, comparing multiple suppliers in one place. Portugal first."
@@ -28,10 +33,5 @@
        "name":"Grand Hero Farmer",
        "url":"https://github.com/DanyBoss/GrandHeroFarmer",
        "desc":"Conquer resource farming at lightning speed with this bot application - it's faster than light!"
-    },
-    {
-        "name":"thankful",
-        "url":"https://thankful.ayydany.com/",
-        "desc":"Say \"thanks\" and find what you need with a smile! This cute startpage boasts a \"smartish\" searchbar for effortless browsing."
     }
 ]
