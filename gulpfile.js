@@ -67,18 +67,18 @@ export const deps = async () => {
     await runCommand("ncu", ["--version"], { stdio: "ignore" });
   } catch (error) {
     throw new Error(
-      "ncu (npm-check-updates) is not installed. Install it globally (`npm install -g npm-check-updates`) or add it locally."
+      "ncu (npm-check-updates) is not installed. Install it globally (`pnpm add -g npm-check-updates`) or add it locally."
     );
   }
 
   await runCommand("ncu", ["-u"]);
-  await runCommand("npm", ["install"]);
+  await runCommand("pnpm", ["install"]);
 };
 
 // Local theme development.
 // Hexo prefers themes/<name>/ over node_modules/hexo-theme-<name>/, so a
 // gitignored themes/cactus symlink to the theme checkout overrides the pinned
-// npm dependency locally without touching package.json or CI.
+// dependency locally without touching package.json or CI.
 const themeRepo = "ayydany/hexo-theme-cactus-catppuccin";
 const themeLinkPath = resolve(process.cwd(), "themes", "cactus");
 const themeCheckout = resolve(
@@ -103,7 +103,7 @@ async function assertThemeNotLinked() {
   const target = await linkedThemeTarget();
   if (target) {
     throw new Error(
-      `Local theme is linked (${target}). Run \`npx gulp themeUnlink\` before deploying.`
+      `Local theme is linked (${target}). Run \`pnpm gulp themeUnlink\` before deploying.`
     );
   }
 }
@@ -123,7 +123,7 @@ export async function themeLink() {
     return;
   }
   if (target) {
-    throw new Error(`themes/cactus already points to ${target}. Run \`npx gulp themeUnlink\` first.`);
+    throw new Error(`themes/cactus already points to ${target}. Run \`pnpm gulp themeUnlink\` first.`);
   }
 
   await mkdir(join(themeLinkPath, ".."), { recursive: true });
@@ -134,22 +134,23 @@ export async function themeLink() {
 export async function themeUnlink() {
   const target = await linkedThemeTarget();
   if (!target) {
-    console.log("Theme is not linked; using the pinned npm dependency.");
+    console.log("Theme is not linked; using the pinned dependency.");
     return;
   }
 
   await rm(themeLinkPath);
   await rmdir(join(themeLinkPath, "..")).catch(() => {});
-  console.log("Unlinked themes/cactus; using the pinned npm dependency.");
+  console.log("Unlinked themes/cactus; using the pinned dependency.");
 }
 
-// Pin the npm dependency to a pushed theme commit.
-// THEME_REF may be a branch name (default: master) or a commit SHA.
+// Pin the theme dependency to a pushed theme commit.
+// THEME_REF may be a branch name (default: master) or a full commit SHA.
+// pnpm only resolves a short SHA while it is the tip of a branch.
 export async function themeBump() {
   const ref = process.env.THEME_REF ?? "master";
   let sha = ref;
 
-  if (!/^[0-9a-f]{7,40}$/.test(ref)) {
+  if (!/^[0-9a-f]{40}$/.test(ref)) {
     const remote = await captureCommand("git", [
       "ls-remote",
       `https://github.com/${themeRepo}.git`,
@@ -157,13 +158,14 @@ export async function themeBump() {
     ]);
     sha = remote.split(/\s+/)[0];
     if (!sha) {
-      throw new Error(`Branch ${ref} not found on ${themeRepo}. Push the theme first.`);
+      throw new Error(
+        `Branch ${ref} not found on ${themeRepo}. Push the theme first, or use a full commit SHA.`
+      );
     }
   }
 
-  const shortSha = sha.slice(0, 7);
-  await runCommand("npm", ["install", `hexo-theme-cactus@github:${themeRepo}#${shortSha}`]);
-  console.log(`Pinned hexo-theme-cactus to ${themeRepo}#${shortSha}`);
+  await runCommand("pnpm", ["add", `hexo-theme-cactus@github:${themeRepo}#${sha}`]);
+  console.log(`Pinned hexo-theme-cactus to ${themeRepo}#${sha}`);
 }
 
 // Obsidian vault -> Hexo posts (see tools/vault-sync.mjs).

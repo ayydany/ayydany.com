@@ -8,13 +8,13 @@ This project uses [Hexo](https://hexo.io/) for static site generation and [Gulp]
 
 ```bash
 
-npm install
+pnpm install
 
 ```
 
 ### VS Code tasks
 
-The repo includes `.vscode/tasks.json` so you can run the gulp tasks from `Terminal > Run Task…` (they call `npx gulp <task>`).
+The repo includes `.vscode/tasks.json` so you can run the gulp tasks from `Terminal > Run Task…` (they call `pnpm gulp <task>`).
 
 ### Common Gulp Tasks
 
@@ -33,13 +33,13 @@ gulp generate
 
 ```
 
-- **Update dependencies (ncu -u + npm install):**
+- **Update dependencies (ncu -u + pnpm install):**
 
 ```bash
 gulp deps
 ```
 
-Requires `npm-check-updates` (`ncu`) to be installed (`npm i -g npm-check-updates`), otherwise the task will error.
+Requires `npm-check-updates` (`ncu`) to be installed (`pnpm add -g npm-check-updates`), otherwise the task will error.
 
 - **Deploy:**
 
@@ -78,8 +78,8 @@ site_tags: [linux, obsidian]  # becomes the Hexo `tags`
 ```
 
 ```bash
-npx gulp preview     # sync, watch the vault, and serve drafts at http://localhost:4000
-npx gulp vaultSync   # one-off sync
+pnpm gulp preview     # sync, watch the vault, and serve drafts at http://localhost:4000
+pnpm gulp vaultSync   # one-off sync
 ```
 
 - `![[image.png|caption]]` and `![alt](attachments/image.png)` become `{% asset_img %}`; images are looked up in `Posts/attachments/`, then `99 Attachments/`.
@@ -93,11 +93,11 @@ npx gulp vaultSync   # one-off sync
 The theme ([`ayydany/hexo-theme-cactus-catppuccin`](https://github.com/ayydany/hexo-theme-cactus-catppuccin)) is pinned in `package.json`. To work on it against this site without pushing anything:
 
 ```bash
-npx gulp themeLink    # symlink themes/cactus -> ../hexo-theme-cactus-catppuccin (gitignored)
-npx gulp dev          # edit the theme; changes are picked up live
+pnpm gulp themeLink    # symlink themes/cactus -> ../hexo-theme-cactus-catppuccin (gitignored)
+pnpm gulp dev          # edit the theme; changes are picked up live
 # commit + push in the theme repo, then:
-npx gulp themeUnlink
-npx gulp themeBump    # optional: refresh the local pin to the theme's latest master (THEME_REF=<ref> to override)
+pnpm gulp themeUnlink
+pnpm gulp themeBump    # optional: refresh the local pin to the theme's latest master (THEME_REF=<ref> to override)
 ```
 
 CI (build and deploy) always installs the theme's latest `master` itself, so the committed pin only affects local builds. To publish a theme change, push to `master` here or run the Deploy workflow manually.

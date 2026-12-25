@@ -4,7 +4,7 @@
     {
       "label": "Gulp: dev",
       "type": "shell",
-      "command": "npx",
+      "command": "pnpm",
       "args": ["gulp", "dev"],
       "problemMatcher": [],
       "group": {
@@ -21,7 +21,7 @@
     {
       "label": "Gulp: serve",
       "type": "shell",
-      "command": "npx",
+      "command": "pnpm",
       "args": ["gulp", "serve"],
       "problemMatcher": [],
       "group": {
@@ -38,7 +38,7 @@
     {
       "label": "Gulp: generate",
       "type": "shell",
-      "command": "npx",
+      "command": "pnpm",
       "args": ["gulp", "generate"],
       "problemMatcher": [],
       "group": {
@@ -55,7 +55,7 @@
     {
       "label": "Gulp: deploy",
       "type": "shell",
-      "command": "npx",
+      "command": "pnpm",
       "args": ["gulp", "deploy"],
       "problemMatcher": [],
       "group": {
@@ -72,7 +72,7 @@
     {
       "label": "Gulp: clean",
       "type": "shell",
-      "command": "npx",
+      "command": "pnpm",
       "args": ["gulp", "clean"],
       "problemMatcher": [],
       "group": {
@@ -87,16 +87,16 @@
       }
     },
     {
-      "label": "Gulp: deps (ncu -u + npm install)",
+      "label": "Gulp: deps (ncu -u + pnpm install)",
       "type": "shell",
-      "command": "npx",
+      "command": "pnpm",
       "args": ["gulp", "deps"],
       "problemMatcher": [],
       "group": {
         "kind": "build",
         "isDefault": false
       },
-      "detail": "Update deps with ncu -u then npm install",
+      "detail": "Update deps with ncu -u then pnpm install",
       "presentation": {
         "reveal": "always",
         "panel": "dedicated",
@@ -106,7 +106,7 @@
     {
       "label": "Hexo: new post",
       "type": "shell",
-      "command": "npx",
+      "command": "pnpm",
       "args": ["hexo", "new", "post", "${input:postTitle}"],
       "problemMatcher": [],
       "detail": "Create a new post using scaffolds/post.md",
@@ -119,7 +119,7 @@
     {
       "label": "Hexo: new page",
       "type": "shell",
-      "command": "npx",
+      "command": "pnpm",
       "args": ["hexo", "new", "page", "${input:pageTitle}"],
       "problemMatcher": [],
       "detail": "Create a new page using scaffolds/page.md",
@@ -132,7 +132,7 @@
     {
       "label": "Hexo: new draft",
       "type": "shell",
-      "command": "npx",
+      "command": "pnpm",
       "args": ["hexo", "new", "draft", "${input:draftTitle}"],
       "problemMatcher": [],
       "detail": "Create a new draft using scaffolds/draft.md",
@@ -145,7 +145,7 @@
     {
       "label": "Hexo: new review",
       "type": "shell",
-      "command": "npx",
+      "command": "pnpm",
       "args": ["hexo", "new", "review", "${input:reviewTitle}"],
       "problemMatcher": [],
       "detail": "Create a new review using scaffolds/review.md",
@@ -158,7 +158,7 @@
     {
       "label": "Hexo: publish draft",
       "type": "shell",
-      "command": "npx",
+      "command": "pnpm",
       "args": ["hexo", "publish", "${input:draftToPublish}"],
       "problemMatcher": [],
       "detail": "Publish a draft from source/_drafts to _posts",

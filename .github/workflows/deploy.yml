@@ -21,19 +21,22 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v7
 
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v6
+
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
           node-version: 22
-          cache: npm
+          cache: pnpm
 
       - name: Install dependencies
-        run: npm ci
+        run: pnpm install --frozen-lockfile
 
       - name: Use latest theme
         # Ignore the committed theme pin and build with the theme's current master.
         run: |
-          npx gulp themeBump
+          pnpm gulp themeBump
           echo "Theme: $(node -p "require('./package.json').dependencies['hexo-theme-cactus']")" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Configure Git author
@@ -49,12 +52,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Clean site
-        run: npx hexo clean
+        run: pnpm hexo clean
 
       - name: Build site
-        run: npx hexo generate
+        run: pnpm hexo generate
 
       - name: Deploy to live branch
-        run: npx hexo deploy
+        run: pnpm hexo deploy
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

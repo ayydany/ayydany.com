@@ -28,7 +28,7 @@ Expert guidance for managing the **ayydany.com** website, including content crea
 ## 🎨 Theme Customization
 
 - **Config Overrides**: All theme-specific settings should be made in `_config.cactus.yml`.
-- **NPM Integration**: The Cactus theme is managed via NPM. To update, run `npm install github:ayydany/hexo-theme-cactus --save`.
+- **Theme Dependency**: The Cactus theme is a dependency pinned in `package.json`. To update the pin, run `pnpm gulp themeBump`.
 
 ## 📂 Troubleshooting
 
