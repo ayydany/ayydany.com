@@ -14,13 +14,13 @@ This repository contains the source code for my personal portfolio website, buil
 
 | Task | Command | Description |
 | :--- | :--- | :--- |
-| **Clean** | `npx gulp clean` | Removes `public/`, `db.json`, `node_modules/`, and `.deploy_git/`. |
-| **Develop** | `npx gulp dev` | Runs `hexo generate -w` and `hexo server` together. |
-| **Generate** | `npx gulp generate` | Builds the static site into `public/`. |
-| **Deploy** | `npx gulp deploy` | Deploys to the `live` branch. Normally CI does this on push to `master`. Refuses to run while the theme is linked. |
-| **New Post** | `npx hexo new post "Title"` | Creates a new blog post in `source/_posts/`. Prefer writing in the vault (below). |
-| **Vault Sync** | `npx gulp vaultSync` | Syncs Obsidian vault posts with a `status` into `source/_drafts` / `source/_posts`. |
-| **Preview** | `npx gulp preview` | Vault sync in watch mode plus `hexo server --draft`. |
+| **Clean** | `pnpm gulp clean` | Removes `public/`, `db.json`, `node_modules/`, and `.deploy_git/`. |
+| **Develop** | `pnpm gulp dev` | Runs `hexo generate -w` and `hexo server` together. |
+| **Generate** | `pnpm gulp generate` | Builds the static site into `public/`. |
+| **Deploy** | `pnpm gulp deploy` | Deploys to the `live` branch. Normally CI does this on push to `master`. Refuses to run while the theme is linked. |
+| **New Post** | `pnpm hexo new post "Title"` | Creates a new blog post in `source/_posts/`. Prefer writing in the vault (below). |
+| **Vault Sync** | `pnpm gulp vaultSync` | Syncs Obsidian vault posts with a `status` into `source/_drafts` / `source/_posts`. |
+| **Preview** | `pnpm gulp preview` | Vault sync in watch mode plus `hexo server --draft`. |
 
 ## ✍️ Vault Posts
 
@@ -30,20 +30,20 @@ Posts synced from the Obsidian vault (`tools/vault-sync.mjs`, listed in `vault-s
 
 - `.github/workflows/build.yml`: build-only check on pull requests.
 - `.github/workflows/deploy.yml`: builds and deploys to `live` on every push to `master`.
-- **Both workflows build with the theme's latest `master`**, not the committed pin. After `npm ci` they run `npx gulp themeBump` (in the runner only; nothing is committed back). So whatever is on theme `master` ships on the next site deploy, and the committed pin only affects local builds.
+- **Both workflows build with the theme's latest `master`**, not the committed pin. After `pnpm install` they run `pnpm gulp themeBump` (in the runner only; nothing is committed back). So whatever is on theme `master` ships on the next site deploy, and the committed pin only affects local builds.
 
 ## 🎨 Theme Development Loop
 
-The theme is an npm dependency pinned to a commit SHA in `package.json`, but CI always builds with the theme's latest `master` (see CI above). **Theme `master` is effectively production**: it goes live on the next site deploy. So iterate locally and only merge working theme changes:
+The theme is a dependency pinned to a commit SHA in `package.json`, but CI always builds with the theme's latest `master` (see CI above). **Theme `master` is effectively production**: it goes live on the next site deploy. So iterate locally and only merge working theme changes:
 
-1. **Link** the local checkout: `npx gulp themeLink`
+1. **Link** the local checkout: `pnpm gulp themeLink`
    - Creates the gitignored symlink `themes/cactus -> ../hexo-theme-cactus-catppuccin`. Hexo prefers `themes/<name>/` over `node_modules/hexo-theme-<name>/`, so the local theme overrides the pinned one. `package.json` and the lockfile are not touched.
    - Set `THEME_DIR=/path/to/checkout` if the theme lives elsewhere.
-2. **Develop**: `npx gulp dev`, then edit files in the theme repo. Watch mode picks up theme changes.
-3. **Verify the theme** in its own repo: `npm test` and `npm run lint`.
+2. **Develop**: `pnpm gulp dev`, then edit files in the theme repo. Watch mode picks up theme changes.
+3. **Verify the theme** in its own repo: `pnpm test` and `pnpm lint`.
 4. **Commit and push** the theme changes from the theme repo, using its own branch/PR flow.
-5. **Unlink**: `npx gulp themeUnlink`
-6. **Optional: refresh the local pin** with `npx gulp themeBump` so local builds match what CI deploys. Defaults to the theme's remote `master`; `THEME_REF=<branch-or-sha>` picks another. Commit `package.json` and `package-lock.json` together as one `chore(theme): ...` commit. CI doesn't need this.
+5. **Unlink**: `pnpm gulp themeUnlink`
+6. **Optional: refresh the local pin** with `pnpm gulp themeBump` so local builds match what CI deploys. Defaults to the theme's remote `master`; `THEME_REF=<branch-or-full-sha>` picks another. Commit `package.json` and `pnpm-lock.yaml` together as one `chore(theme): ...` commit. CI doesn't need this.
    - To publish a theme change, push any commit to site `master` or run the Deploy workflow manually (`gh workflow run deploy.yml`).
 
 Rules for agents:

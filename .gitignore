@@ -19,8 +19,8 @@ node_modules
 public
 db.json
 
-# Local theme checkout symlink (npx gulp themeLink)
+# Local theme checkout symlink (pnpm gulp themeLink)
 themes/
 
-# Vault drafts (npx gulp vaultSync); they live in the Obsidian vault
+# Vault drafts (pnpm gulp vaultSync); they live in the Obsidian vault
 source/_drafts/
