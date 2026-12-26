@@ -18,7 +18,7 @@
     "hexo-renderer-marked": "^7.0.1",
     "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
-    "hexo-theme-cactus": "github:ayydany/hexo-theme-cactus-catppuccin#91bc4c6ab7b625d1c230069b0c9af9054006a7b1",
+    "hexo-theme-cactus": "github:ayydany/hexo-theme-cactus-catppuccin#7622bc825fd49087be3e55c4d19715e9d5a7a924",
     "js-yaml": "^4.3.2"
   }
 }

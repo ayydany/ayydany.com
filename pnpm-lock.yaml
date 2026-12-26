@@ -219,8 +219,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0(supports-color@7.2.0)
       hexo-theme-cactus:
-        specifier: github:ayydany/hexo-theme-cactus-catppuccin#91bc4c6ab7b625d1c230069b0c9af9054006a7b1
-        version: hexo-theme-cactus-catppuccin@https://codeload.github.com/ayydany/hexo-theme-cactus-catppuccin/tar.gz/91bc4c6ab7b625d1c230069b0c9af9054006a7b1
+        specifier: github:ayydany/hexo-theme-cactus-catppuccin#7622bc825fd49087be3e55c4d19715e9d5a7a924
+        version: hexo-theme-cactus-catppuccin@https://codeload.github.com/ayydany/hexo-theme-cactus-catppuccin/tar.gz/7622bc825fd49087be3e55c4d19715e9d5a7a924
       js-yaml:
         specifier: ^4.3.2
         version: 4.3.2
@@ -845,8 +845,8 @@ packages:
     resolution: {integrity: sha512-u4s0ty9Aew6jV+a9oMrXBwhrRpUQ0U8PWM/88a5aHgDru58VY81mVrxOFxs788NAsWQ8OvsJtF5m7mnXoRnSIA==}
     engines: {node: '>=12.13.0'}
 
-  hexo-theme-cactus-catppuccin@https://codeload.github.com/ayydany/hexo-theme-cactus-catppuccin/tar.gz/91bc4c6ab7b625d1c230069b0c9af9054006a7b1:
-    resolution: {gitHosted: true, integrity: sha512-UDRn3IFWHZNZVwBdiG4XrYXWngksCg6hNiH8Ef5ZdEQ/f8f8L9dQgFpJIBdVi4BMc/482goPfZnyPInlPHxkeg==, tarball: https://codeload.github.com/ayydany/hexo-theme-cactus-catppuccin/tar.gz/91bc4c6ab7b625d1c230069b0c9af9054006a7b1}
+  hexo-theme-cactus-catppuccin@https://codeload.github.com/ayydany/hexo-theme-cactus-catppuccin/tar.gz/7622bc825fd49087be3e55c4d19715e9d5a7a924:
+    resolution: {gitHosted: true, integrity: sha512-+ooNSF1emkyF7mBz4nweq5wxhcM5De1zgnof16YFpQjdwMRQQV8nSBwXYVRNfs7HdGVueUKYwngrIUeDzORz+Q==, tarball: https://codeload.github.com/ayydany/hexo-theme-cactus-catppuccin/tar.gz/7622bc825fd49087be3e55c4d19715e9d5a7a924}
     version: 3.0.0
 
   hexo-util@2.7.0:
@@ -2274,7 +2274,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  hexo-theme-cactus-catppuccin@https://codeload.github.com/ayydany/hexo-theme-cactus-catppuccin/tar.gz/91bc4c6ab7b625d1c230069b0c9af9054006a7b1:
+  hexo-theme-cactus-catppuccin@https://codeload.github.com/ayydany/hexo-theme-cactus-catppuccin/tar.gz/7622bc825fd49087be3e55c4d19715e9d5a7a924:
     dependencies:
       '@fortawesome/fontawesome-free': 7.0.0
       clipboard: 2.0.11
