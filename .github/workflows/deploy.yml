@@ -56,6 +56,9 @@ jobs:
 
       - name: Build site
         run: pnpm hexo generate
+        env:
+          # Reads public repository details for the project cards
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Deploy to live branch
         run: pnpm hexo deploy

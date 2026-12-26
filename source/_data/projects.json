@@ -1,47 +1,73 @@
 [
-    {
-        "name":"Kinpool",
-        "url":"https://kinpool.ayydany.com/",
-        "desc":"Find the co-op games your Steam family can play tonight. It pools everyone's libraries and counts every copy, so you know who can play with whom."
-    },
-    {
-        "name":"Umbra",
-        "url":"https://umbra.ayydany.com/",
-        "desc":"Endless ambient soundscapes that play in your browser: a wizard in a dungeon, a boat above black water. Sounds are synthesized live, so nothing loops the same way twice."
-    },
-    {
-       "name":"Wayfinder",
-       "url":"https://wayfinder.ayydany.com/",
-       "desc":"See which cashback and shopping-benefit programmes list a shop before you buy, comparing multiple suppliers in one place. Portugal first."
-    },
-    {
-       "name":"Olympics",
-       "url":"https://olympics.ayydany.com/",
-       "desc":"Dive into Olympic history and trends with an interactive D3.js visualization, exploring medals, countries, and more."
-    },
-    {
-        "name":"Shard",
-        "url":"https://github.com/ayydany/shard",
-        "desc":"A small piece of my Obsidian vault on the desktop: tasks, reminders and the journal in the KDE panel, and Claude Code sessions in the Mac menu bar."
-    },
-    {
-        "name":"Atlaspuccin",
-        "url":"https://github.com/ayydany/obsidian-atlaspuccin",
-        "desc":"A Catppuccin theme for Obsidian that stays close to the native app, with pill tabs, coloured folders and a black mode for phones."
-    },
-    {
-        "name":"Cactus Catppuccin",
-        "url":"https://github.com/ayydany/hexo-theme-cactus-catppuccin",
-        "desc":"A personal fork of the Cactus theme for Hexo, featuring Catppuccin Mocha colors and custom UI components."
-    },
-    {
-      "name":"iRave (2012)",
-      "url":"https://irave.ayydany.com/",
-      "desc":"Experience music festivals like never before with this innovative smartwatch app mockup (designed in 2012)"
-    },
-    {
-       "name":"Grand Hero Farmer",
-       "url":"https://github.com/DanyBoss/GrandHeroFarmer",
-       "desc":"Conquer resource farming at lightning speed with this bot application - it's faster than light!"
-    }
+  {
+    "name": "Kinpool",
+    "url": "https://kinpool.ayydany.com/",
+    "desc": "Find the co-op games your Steam family can play tonight. It pools everyone's libraries and counts every copy, so you know who can play with whom.",
+    "category": "Web Apps"
+  },
+  {
+    "name": "Umbra",
+    "url": "https://umbra.ayydany.com/",
+    "desc": "Endless ambient soundscapes that play in your browser: a wizard in a dungeon, a boat above black water. Sounds are synthesized live, so nothing loops the same way twice.",
+    "category": "Web Apps",
+    "repo": "ayydany/umbra"
+  },
+  {
+    "name": "Wayfinder",
+    "url": "https://wayfinder.ayydany.com/",
+    "desc": "See which cashback and shopping-benefit programmes list a shop before you buy, comparing multiple suppliers in one place. Portugal first.",
+    "category": "Web Apps"
+  },
+  {
+    "name": "Olympics",
+    "url": "https://olympics.ayydany.com/",
+    "desc": "An interactive D3 dashboard of Summer Olympics data, from 1896 to 2012.",
+    "category": "Data & Visualization",
+    "repo": "ayydany/Olympics-Visualization"
+  },
+  {
+    "name": "simpsonwave",
+    "url": "https://simpsonwave.ayydany.com/",
+    "desc": "A vaporwave-style animated chat page. An experiment I never finished.",
+    "category": "Data & Visualization",
+    "repo": "ayydany/chillvibes",
+    "home": false
+  },
+  {
+    "name": "Shard",
+    "url": "https://github.com/ayydany/shard",
+    "desc": "A small piece of my Obsidian vault on the desktop: tasks, reminders and the journal in the KDE panel, and Claude Code sessions in the Mac menu bar.",
+    "category": "UI & Mini-Projects",
+    "repo": "ayydany/shard"
+  },
+  {
+    "name": "thankful",
+    "url": "https://thankful.ayydany.com/",
+    "desc": "A minimal, customizable browser start page with a \"smartish\" search bar.",
+    "category": "UI & Mini-Projects",
+    "repo": "ayydany/thankful",
+    "home": false
+  },
+  {
+    "name": "ubiquitous",
+    "url": "https://ubiquitous.ayydany.com/",
+    "desc": "A minimal browser start page with random backgrounds.",
+    "category": "UI & Mini-Projects",
+    "repo": "ayydany/ubiquitous",
+    "home": false
+  },
+  {
+    "name": "Atlaspuccin",
+    "url": "https://github.com/ayydany/obsidian-atlaspuccin",
+    "desc": "A Catppuccin theme for Obsidian that stays close to the native app, with pill tabs, coloured folders and a black mode for phones.",
+    "category": "Open Source",
+    "repo": "ayydany/obsidian-atlaspuccin"
+  },
+  {
+    "name": "Cactus Catppuccin",
+    "url": "https://github.com/ayydany/hexo-theme-cactus-catppuccin",
+    "desc": "The Hexo theme behind this site. A minimalist take on Cactus, with all four Catppuccin palettes.",
+    "category": "Open Source",
+    "repo": "ayydany/hexo-theme-cactus-catppuccin"
+  }
 ]
