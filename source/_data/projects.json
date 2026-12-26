@@ -20,6 +20,16 @@
        "desc":"Dive into Olympic history and trends with an interactive D3.js visualization, exploring medals, countries, and more."
     },
     {
+        "name":"Shard",
+        "url":"https://github.com/ayydany/shard",
+        "desc":"A small piece of my Obsidian vault on the desktop: tasks, reminders and the journal in the KDE panel, and Claude Code sessions in the Mac menu bar."
+    },
+    {
+        "name":"Atlaspuccin",
+        "url":"https://github.com/ayydany/obsidian-atlaspuccin",
+        "desc":"A Catppuccin theme for Obsidian that stays close to the native app, with pill tabs, coloured folders and a black mode for phones."
+    },
+    {
         "name":"Cactus Catppuccin",
         "url":"https://github.com/ayydany/hexo-theme-cactus-catppuccin",
         "desc":"A personal fork of the Cactus theme for Hexo, featuring Catppuccin Mocha colors and custom UI components."
