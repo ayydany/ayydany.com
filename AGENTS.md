@@ -26,6 +26,14 @@ This repository contains the source code for my personal portfolio website, buil
 
 Posts synced from the Obsidian vault (`tools/vault-sync.mjs`, listed in `vault-sync.json`) are generated files: edit the vault note, not `source/_posts/<slug>.md`, or the next sync overwrites it. `source/_drafts/` is gitignored and generated. See README "Writing posts in Obsidian".
 
+## 🗂 Projects
+
+`source/_data/projects.json` is the only list of projects. The homepage and the Projects page both render it as cards, so don't add projects to `source/projects/index.md`.
+
+- `category` groups the Projects page, in order of first appearance. `home: false` keeps a project off the homepage.
+- `summary` is the short text on the homepage cards, `desc` the full one on the Projects page.
+- `repo` (`owner/name`) adds the language, stars, forks, licence and last update. They are fetched when the site builds, so they only change on a deploy. Private repos show the site address instead.
+
 ## ✅ CI
 
 - `.github/workflows/build.yml`: build-only check on pull requests.

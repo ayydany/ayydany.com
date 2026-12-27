@@ -41,6 +41,9 @@ jobs:
         run: |
           pnpm hexo clean
           pnpm hexo generate
+        env:
+          # Reads public repository details for the project cards
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Check output
         run: test -s public/index.html
