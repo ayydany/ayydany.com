@@ -1,6 +1,6 @@
 # ayydany.com
 
-<a href="https://buymeacoffee.com/ayydany"><img src="https://raw.githubusercontent.com/ayydany/ayydany/main/assets/buy-me-a-coffee.svg" height="40" alt="Buy me a coffee"></a>
+<a href="https://www.buymeacoffee.com/ayydany"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="217" height="60"></a>
 
 This project uses [Hexo](https://hexo.io/) for static site generation and [Gulp](https://gulpjs.com/) to simplify common tasks.
 
