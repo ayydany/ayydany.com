@@ -1,7 +1,5 @@
 # ayydany.com
 
-[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-cba6f7?logo=buymeacoffee&logoColor=1e1e2e)](https://buymeacoffee.com/ayydany)
-
 This project uses [Hexo](https://hexo.io/) for static site generation and [Gulp](https://gulpjs.com/) to simplify common tasks.
 
 ## Usage
@@ -137,3 +135,7 @@ Move drafts to `source/_posts` (or run `hexo publish <draft>`) when ready.
 ---
 
 Using Gulp makes running Hexo tasks easier and more consistent!
+
+If this helped you out, a coffee is always appreciated 😄
+
+<a href="https://www.buymeacoffee.com/ayydany"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="217" height="60"></a>
