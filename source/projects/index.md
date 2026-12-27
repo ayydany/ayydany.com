@@ -4,4 +4,4 @@ layout: page
 type: projects
 ---
 
-Web apps, silly games, themes, desktop tools and a few experiments.
+Things I've built over the years: web apps, desktop tools, silly games and themes.
