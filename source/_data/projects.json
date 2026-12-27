@@ -27,7 +27,8 @@
     "summary": "A small piece of my Obsidian vault on the desktop.",
     "desc": "A small piece of my Obsidian vault on the desktop: tasks, reminders and the journal in the KDE panel, and Claude Code sessions in the Mac menu bar.",
     "category": "Things I've built",
-    "repo": "ayydany/shard"
+    "repo": "ayydany/shard",
+    "home": false
   },
   {
     "name": "Olympics",
