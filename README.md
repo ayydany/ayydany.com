@@ -136,6 +136,6 @@ Move drafts to `source/_posts` (or run `hexo publish <draft>`) when ready.
 
 Using Gulp makes running Hexo tasks easier and more consistent!
 
-If this helped you out, a coffee is always appreciated 😄
+If this helped you out, a coffee is always appreciated.
 
 <a href="https://www.buymeacoffee.com/ayydany"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="180" align="middle"></a> <a href="https://ko-fi.com/ayydany"><img src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Buy Me a Coffee at ko-fi.com" width="180" align="middle"></a>
