@@ -13,6 +13,7 @@
 
 .deploy_git
 .github/*
+!.github/dependabot.yml
 !.github/workflows/
 !.github/workflows/**
 node_modules
