@@ -1,2 +1,6 @@
 allowBuilds:
   hexo-util: true
+# Patched versions for packages that Hexo's own dependencies still hold back.
+overrides:
+  domutils@<4.1.0: ^4.1.0
+  parse5@<8.1.1: ^8.1.1
