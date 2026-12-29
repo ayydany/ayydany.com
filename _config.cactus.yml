@@ -216,7 +216,7 @@ utterances:
 
 google_analytics:
   enabled: true
-  id: UA-119587985-1
+  id: G-WJF9S4PN87
 
 # Fill in your Baidu Analytics tracking ID to enable Baidu Analytics.
 baidu_analytics:
