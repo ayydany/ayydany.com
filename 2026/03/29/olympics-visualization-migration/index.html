@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+  <!-- so meta -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="HandheldFriendly" content="True" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=5"
+  />
+  <meta name="description" content="It’s been a while since I first built my Olympics Visualization project. Back then it was plain JavaScript with jQuery and D3.js. It did the job, but the more features I added, the harder it got to ma">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Migrating My Olympics Visualization to React &amp; Bun">
+<meta property="og:url" content="https://ayydany.com/2026/03/29/olympics-visualization-migration/index.html">
+<meta property="og:site_name" content="ayydany">
+<meta property="og:description" content="It’s been a while since I first built my Olympics Visualization project. Back then it was plain JavaScript with jQuery and D3.js. It did the job, but the more features I added, the harder it got to ma">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://ayydany.com/2026/03/29/olympics-visualization-migration/olympics-state.svg">
+<meta property="og:image" content="https://ayydany.com/2026/03/29/olympics-visualization-migration/olympics-tooltip.svg">
+<meta property="article:published_time" content="2026-03-29T13:00:00.000Z">
+<meta property="article:modified_time" content="2027-01-02T10:55:14.237Z">
+<meta property="article:author" content="ayydany">
+<meta property="article:tag" content="bun">
+<meta property="article:tag" content="d3">
+<meta property="article:tag" content="migration">
+<meta property="article:tag" content="projects">
+<meta property="article:tag" content="react">
+<meta property="article:tag" content="typescript">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://ayydany.com/2026/03/29/olympics-visualization-migration/olympics-state.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <link rel="shortcut icon" href="/assets/favicon.ico" />
+  
+  <link rel="icon" href="/assets/favicon-192x192.png" type="image/png" sizes="192x192" />
+  
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" sizes="180x180" />
+  
+  <!-- title -->
+  
+  <title>ayydany // Migrating My Olympics Visualization to React &amp; Bun</title>
+  <!-- async scripts -->
+  <!-- Google Analytics -->
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WJF9S4PN87"></script>
+  <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-WJF9S4PN87');
+  </script>
+
+ <!-- Umami Analytics -->
+
+
+  <!-- styles -->
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  <!-- persian styles -->
+  
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Outfit:wght@100..900&family=Recursive:wght@300..1000&display=swap"
+    rel="stylesheet"
+  />
+  <!-- rss -->
+  
+  <!-- mathjax -->
+  
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+<body class="max-width mx-auto px3 ltr" data-copy-label="Copy to clipboard!" data-copied-label="Copied!">
+    
+    
+    
+      <div id="header-post" data-closed class="sidebar-left">
+  <a id="menu-icon" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
+  <a id="menu-icon-tablet" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
+  <a id="top-icon-tablet" href="#" aria-label="Top" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');" style="display:none;"><i class="fa-solid fa-chevron-up fa-lg"></i></a>
+  <span id="menu">
+    <span id="nav">
+      <ul>
+        
+  <li><a href="/">Home</a></li>
+
+  <li><a href="/projects/">Projects</a></li>
+
+  <li><a href="/writing/">Writing</a></li>
+
+  <li><a href="/about/">About</a></li>
+
+
+      </ul>
+    </span>
+    <br/>
+    <span id="actions">
+      <ul>
+        
+        
+        <li><a class="icon" aria-label="Previous post" href="/2026/03/23/my-dotfiles-setup/"><i class="fa-solid fa-chevron-left" aria-hidden="true" onmouseover="$('#i-prev').toggle();" onmouseout="$('#i-prev').toggle();"></i></a></li>
+        
+        
+        <li><a class="icon" aria-label="Next post" href="/2026/07/28/my-dotfiles-outgrew-gnu-stow/"><i class="fa-solid fa-chevron-right" aria-hidden="true" onmouseover="$('#i-next').toggle();" onmouseout="$('#i-next').toggle();"></i></a></li>
+        
+        <li><a class="icon" aria-label="Back to top" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up" aria-hidden="true" onmouseover="$('#i-top').toggle();" onmouseout="$('#i-top').toggle();"></i></a></li>
+      </ul>
+      <span id="i-prev" class="info" style="display:none;">Previous post</span>
+      <span id="i-next" class="info" style="display:none;">Next post</span>
+      <span id="i-top" class="info" style="display:none;">Back to top</span>
+    </span>
+    <br/>
+    
+    
+      <div id="toc">
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Why-migrate"><span class="toc-number">1.</span> <span class="toc-text">Why migrate?</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Organizing-it"><span class="toc-number">2.</span> <span class="toc-text">Organizing it</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Getting-D3-and-React-to-coexist"><span class="toc-number">3.</span> <span class="toc-text">Getting D3 and React to coexist</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#State-with-Zustand"><span class="toc-number">4.</span> <span class="toc-text">State with Zustand</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Tooltips-with-React-portals"><span class="toc-number">5.</span> <span class="toc-text">Tooltips with React portals</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Testing-with-Vitest"><span class="toc-number">6.</span> <span class="toc-text">Testing with Vitest</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Wrapping-up"><span class="toc-number">7.</span> <span class="toc-text">Wrapping up</span></a></li></ol>
+      </div>
+    
+  </span>
+</div>
+
+    
+    <div class="content index py4 ">
+        
+        <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header>
+    
+    <h1 class="posttitle p-name" itemprop="name headline">
+        Migrating My Olympics Visualization to React &amp; Bun
+    </h1>
+
+
+
+    <div class="meta">
+      <span class="author p-author h-card" itemprop="author" itemscope itemtype="http://schema.org/Person">
+        <span class="p-name" itemprop="name">ayydany</span>
+      </span>
+      
+    <div class="postdate">
+      
+        <time datetime="2026-03-29T13:00:00.000Z" class="dt-published" itemprop="datePublished">29/03/2026</time>
+        
+      
+    </div>
+
+
+      
+  
+    <div class="article-reading-time">
+      3 min read
+    </div>
+
+
+      
+
+      
+    <div class="article-tag">
+        <i class="fa-solid fa-tag"></i>
+        <a class="p-category" href="/tags/bun/" rel="tag">bun</a>, <a class="p-category" href="/tags/d3/" rel="tag">d3</a>, <a class="p-category" href="/tags/migration/" rel="tag">migration</a>, <a class="p-category" href="/tags/projects/" rel="tag">projects</a>, <a class="p-category" href="/tags/react/" rel="tag">react</a>, <a class="p-category" href="/tags/typescript/" rel="tag">typescript</a>
+    </div>
+
+
+    </div>
+  </header>
+  
+
+  <div class="content e-content" itemprop="articleBody">
+    <p>It’s been a while since I first built my Olympics Visualization project. Back then it was plain JavaScript with jQuery and D3.js. It did the job, but the more features I added, the harder it got to maintain.</p>
+<p>So I decided it was time for a complete overhaul, and moved the whole thing to React, TypeScript and Bun, following the Bulletproof React architecture.</p>
+<h2 id="Why-migrate"><a href="#Why-migrate" class="headerlink" title="Why migrate?"></a>Why migrate?</h2><p>The original version was classic spaghetti, jQuery selectors and manual DOM manipulation all over the place. Adding a new chart, or changing something like the selected year or country, meant carefully keeping several parts of the app in sync.</p>
+<p>With React the view stays in sync with the state on its own. TypeScript catches errors while I’m writing instead of at runtime, and Zustand replaced the global variables, which made the complex filters a lot easier to handle. Switching from a traditional Node.js setup to Bun and Vite also made developing it much faster.</p>
+<h2 id="Organizing-it"><a href="#Organizing-it" class="headerlink" title="Organizing it"></a>Organizing it</h2><p>I went with the Bulletproof React pattern to keep things organized as the project grows. Instead of one flat <code>components/</code> folder, functionality is grouped into “features”.</p>
+<p>The main one here is the Dashboard, which holds all the visualizations:</p>
+<ul>
+<li><code>src/features/dashboard/components/Worldmap.tsx</code></li>
+<li><code>src/features/dashboard/components/Bubblechart.tsx</code></li>
+<li><code>src/features/dashboard/components/Linechart.tsx</code></li>
+<li><code>src/features/dashboard/components/Scatterplot.tsx</code></li>
+</ul>
+<p>So everything related to one part of the app is easy to find.</p>
+<h2 id="Getting-D3-and-React-to-coexist"><a href="#Getting-D3-and-React-to-coexist" class="headerlink" title="Getting D3 and React to coexist"></a>Getting D3 and React to coexist</h2><p>This was one of the bigger challenges. What I settled on is that React handles the lifecycle and the container, and D3 does the actual rendering inside a <code>useEffect</code> hook.</p>
+<p>For the Worldmap I used a custom D3 Mercator projection, which gave me:</p>
+<ul>
+<li>pan and zoom, with <code>d3-zoom</code></li>
+<li>a diagonal hatching pattern for countries with no data, using SVG <code>&lt;defs&gt;</code></li>
+<li>updating colors and selections without re-rendering the whole SVG</li>
+</ul>
+<h2 id="State-with-Zustand"><a href="#State-with-Zustand" class="headerlink" title="State with Zustand"></a>State with Zustand</h2><p>The drill-down (Sport → Discipline → Event) and selecting multiple countries (up to 4) were some of the most complex parts of the original app.</p>
+<p>With Zustand there’s now a <code>useYearStore</code> that handles all of it globally. I even added a Ctrl + Click on the map to quickly focus on a single country, which clears all the other selections.</p>
+<img src="/2026/03/29/olympics-visualization-migration/olympics-state.svg" class="" title="From global variables to a Zustand store" alt="From global variables to a Zustand store">
+
+<p><em>The same state, before and after.</em></p>
+<h2 id="Tooltips-with-React-portals"><a href="#Tooltips-with-React-portals" class="headerlink" title="Tooltips with React portals"></a>Tooltips with React portals</h2><p>The old version used <code>d3-tip</code>, which sometimes had buggy positioning. For the new one I built my own tooltip component using React Portals.</p>
+<p>It renders at the document body level, so it never gets cut off by a container. I also styled it with Catppuccin colors and added some rich HTML content, including the gold, silver and bronze medals (🥇🥈🥉) to match the original.</p>
+<img src="/2026/03/29/olympics-visualization-migration/olympics-tooltip.svg" class="" title="From d3-tip to a React portal" alt="From d3-tip to a React portal">
+
+<p><em>Goodbye d3-tip.</em></p>
+<h2 id="Testing-with-Vitest"><a href="#Testing-with-Vitest" class="headerlink" title="Testing with Vitest"></a>Testing with Vitest</h2><p>For the first time, this project has a proper test suite. I’m using Vitest for unit and integration tests, it’s really fast (thanks Bun) and works nicely with React Testing Library.</p>
+<h2 id="Wrapping-up"><a href="#Wrapping-up" class="headerlink" title="Wrapping up"></a>Wrapping up</h2><p>This wasn’t only about using newer tools, I wanted a base I can keep building on. It’s cleaner, safer and a lot more fun to work with.</p>
+<p>You can check out the source code, React version included, over on my GitHub!</p>
+
+  </div>
+</article>
+
+
+
+        
+          <div id="footer-post-container">
+  <div id="footer-post">
+
+    <div id="nav-footer" style="display: none">
+      <ul>
+        
+  <li><a href="/">Home</a></li>
+
+  <li><a href="/projects/">Projects</a></li>
+
+  <li><a href="/writing/">Writing</a></li>
+
+  <li><a href="/about/">About</a></li>
+
+
+      </ul>
+    </div>
+
+    
+    
+      <div id="toc-footer" style="display: none">
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Why-migrate"><span class="toc-number">1.</span> <span class="toc-text">Why migrate?</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Organizing-it"><span class="toc-number">2.</span> <span class="toc-text">Organizing it</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Getting-D3-and-React-to-coexist"><span class="toc-number">3.</span> <span class="toc-text">Getting D3 and React to coexist</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#State-with-Zustand"><span class="toc-number">4.</span> <span class="toc-text">State with Zustand</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Tooltips-with-React-portals"><span class="toc-number">5.</span> <span class="toc-text">Tooltips with React portals</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Testing-with-Vitest"><span class="toc-number">6.</span> <span class="toc-text">Testing with Vitest</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Wrapping-up"><span class="toc-number">7.</span> <span class="toc-text">Wrapping up</span></a></li></ol>
+      </div>
+    
+
+    <div id="actions-footer">
+        <a id="menu" class="icon" href="#" onclick="$('#nav-footer').toggle();return false;"><i class="fa-solid fa-bars fa-lg" aria-hidden="true"></i> Menu</a>
+        
+          <a id="toc" class="icon" href="#" onclick="$('#toc-footer').toggle();return false;"><i class="fa-solid fa-list fa-lg" aria-hidden="true"></i> TOC</a>
+        
+        <a id="top" style="display:none" class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up fa-lg" aria-hidden="true"></i> Top</a>
+    </div>
+
+  </div>
+</div>
+
+        
+        
+          <footer id="footer">
+  <div class="footer-left">
+    Copyright &copy;
+    
+    
+    2019-2027
+    ayydany
+  </div>
+  
+</footer>
+
+        
+    </div>
+    <!-- styles -->
+
+
+ 
+  <link
+    rel="preload"
+    href="/lib/font-awesome/css/all.min.css"
+    as="style"
+    onload="this.onload=null;this.rel='stylesheet'"
+  />
+  <noscript
+    ><link
+      rel="stylesheet"
+      href="/lib/font-awesome/css/all.min.css"
+  /></noscript>
+
+
+    <!-- jquery -->
+
+  
+<script src="/lib/jquery/jquery.min.js"></script>
+
+
+
+
+
+<!-- clipboard -->
+
+  
+    
+<script src="/lib/clipboard/clipboard.min.js"></script>
+
+  
+
+
+<script src="/js/main.js"></script>
+
+<!-- search -->
+
+<!-- Baidu Analytics -->
+
+<!-- Cloudflare Analytics -->
+
+<!-- Disqus Comments -->
+
+<!-- utterances Comments -->
+
+
+</body>
+</html>

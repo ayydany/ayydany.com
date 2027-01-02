@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="446" viewBox="0 0 1000 446" role="img" aria-label="Chezmoi picks the darwin, windows or linux-arch profile from the operating system and stops on anything else">
+<rect width="1000" height="446" rx="12" fill="#1e1e2e"/>
+<g font-family="JetBrains Mono, Fira Code, ui-monospace, Menlo, Consolas, monospace" font-size="20">
+<rect x="40" y="40" width="330" height="76" rx="8" fill="#313244"/>
+<text x="62" y="72" fill="#f5c2e7" text-anchor="start" xml:space="preserve">macOS</text>
+<text x="62" y="100" fill="#a6adc8" text-anchor="start" xml:space="preserve" font-size="16">.chezmoi.os = darwin</text>
+<path d="M390 78H600" fill="none" stroke="#7f849c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M593 71L602 78L593 85" fill="none" stroke="#7f849c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="620" y="40" width="340" height="76" rx="8" fill="#313244"/>
+<text x="790" y="85" fill="#f5c2e7" text-anchor="middle" xml:space="preserve" font-size="22">darwin</text>
+<rect x="40" y="140" width="330" height="76" rx="8" fill="#313244"/>
+<text x="62" y="172" fill="#89b4fa" text-anchor="start" xml:space="preserve">Windows</text>
+<text x="62" y="200" fill="#a6adc8" text-anchor="start" xml:space="preserve" font-size="16">.chezmoi.os = windows</text>
+<path d="M390 178H600" fill="none" stroke="#7f849c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M593 171L602 178L593 185" fill="none" stroke="#7f849c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="620" y="140" width="340" height="76" rx="8" fill="#313244"/>
+<text x="790" y="185" fill="#89b4fa" text-anchor="middle" xml:space="preserve" font-size="22">windows</text>
+<rect x="40" y="240" width="330" height="76" rx="8" fill="#313244"/>
+<text x="62" y="272" fill="#f9e2af" text-anchor="start" xml:space="preserve">Arch Linux</text>
+<text x="62" y="300" fill="#a6adc8" text-anchor="start" xml:space="preserve" font-size="16">os-release ID=arch</text>
+<path d="M390 278H600" fill="none" stroke="#7f849c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M593 271L602 278L593 285" fill="none" stroke="#7f849c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="620" y="240" width="340" height="76" rx="8" fill="#313244"/>
+<text x="790" y="285" fill="#f9e2af" text-anchor="middle" xml:space="preserve" font-size="22">linux-arch</text>
+<rect x="40" y="350" width="330" height="56" rx="8" fill="#181825"/>
+<text x="62" y="385" fill="#f38ba8" text-anchor="start" xml:space="preserve">anything else</text>
+<path d="M390 378H600" fill="none" stroke="#f38ba8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M593 371L602 378L593 385" fill="none" stroke="#f38ba8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="620" y="350" width="340" height="56" rx="8" fill="#181825"/>
+<text x="790" y="385" fill="#f38ba8" text-anchor="middle" xml:space="preserve">stop with an error</text>
+</g>
+</svg>

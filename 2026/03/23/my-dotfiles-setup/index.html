@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+  <!-- so meta -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="HandheldFriendly" content="True" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=5"
+  />
+  <meta name="description" content="The struggle is realJuggling two computers was a bit of a pain. I had my Arch Linux workstation (KDE Plasma for the win) and a MacBook for when I actually needed to move around, and they felt like two">
+<meta property="og:type" content="article">
+<meta property="og:title" content="My Dotfiles Setup: A Tale of Two Systems">
+<meta property="og:url" content="https://ayydany.com/2026/03/23/my-dotfiles-setup/index.html">
+<meta property="og:site_name" content="ayydany">
+<meta property="og:description" content="The struggle is realJuggling two computers was a bit of a pain. I had my Arch Linux workstation (KDE Plasma for the win) and a MacBook for when I actually needed to move around, and they felt like two">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://ayydany.com/2026/03/23/my-dotfiles-setup/install-parallel.svg">
+<meta property="article:published_time" content="2026-03-23T15:00:00.000Z">
+<meta property="article:modified_time" content="2027-01-02T10:55:14.237Z">
+<meta property="article:author" content="ayydany">
+<meta property="article:tag" content="automation">
+<meta property="article:tag" content="dotfiles">
+<meta property="article:tag" content="thoughts">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://ayydany.com/2026/03/23/my-dotfiles-setup/install-parallel.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <link rel="shortcut icon" href="/assets/favicon.ico" />
+  
+  <link rel="icon" href="/assets/favicon-192x192.png" type="image/png" sizes="192x192" />
+  
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" sizes="180x180" />
+  
+  <!-- title -->
+  
+  <title>ayydany // My Dotfiles Setup: A Tale of Two Systems</title>
+  <!-- async scripts -->
+  <!-- Google Analytics -->
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WJF9S4PN87"></script>
+  <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-WJF9S4PN87');
+  </script>
+
+ <!-- Umami Analytics -->
+
+
+  <!-- styles -->
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  <!-- persian styles -->
+  
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Outfit:wght@100..900&family=Recursive:wght@300..1000&display=swap"
+    rel="stylesheet"
+  />
+  <!-- rss -->
+  
+  <!-- mathjax -->
+  
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+<body class="max-width mx-auto px3 ltr" data-copy-label="Copy to clipboard!" data-copied-label="Copied!">
+    
+    
+    
+      <div id="header-post" data-closed class="sidebar-left">
+  <a id="menu-icon" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
+  <a id="menu-icon-tablet" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
+  <a id="top-icon-tablet" href="#" aria-label="Top" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');" style="display:none;"><i class="fa-solid fa-chevron-up fa-lg"></i></a>
+  <span id="menu">
+    <span id="nav">
+      <ul>
+        
+  <li><a href="/">Home</a></li>
+
+  <li><a href="/projects/">Projects</a></li>
+
+  <li><a href="/writing/">Writing</a></li>
+
+  <li><a href="/about/">About</a></li>
+
+
+      </ul>
+    </span>
+    <br/>
+    <span id="actions">
+      <ul>
+        
+        
+        <li><a class="icon" aria-label="Previous post" href="/2025/01/27/a-year-in-linux/"><i class="fa-solid fa-chevron-left" aria-hidden="true" onmouseover="$('#i-prev').toggle();" onmouseout="$('#i-prev').toggle();"></i></a></li>
+        
+        
+        <li><a class="icon" aria-label="Next post" href="/2026/03/29/olympics-visualization-migration/"><i class="fa-solid fa-chevron-right" aria-hidden="true" onmouseover="$('#i-next').toggle();" onmouseout="$('#i-next').toggle();"></i></a></li>
+        
+        <li><a class="icon" aria-label="Back to top" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up" aria-hidden="true" onmouseover="$('#i-top').toggle();" onmouseout="$('#i-top').toggle();"></i></a></li>
+      </ul>
+      <span id="i-prev" class="info" style="display:none;">Previous post</span>
+      <span id="i-next" class="info" style="display:none;">Next post</span>
+      <span id="i-top" class="info" style="display:none;">Back to top</span>
+    </span>
+    <br/>
+    
+    
+      <div id="toc">
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#The-struggle-is-real"><span class="toc-number">1.</span> <span class="toc-text">The struggle is real</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#One-repo-for-everything"><span class="toc-number">2.</span> <span class="toc-text">One repo for everything</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#GNU-Stow"><span class="toc-number">3.</span> <span class="toc-text">GNU Stow</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#The-overkill-script"><span class="toc-number">3.1.</span> <span class="toc-text">The overkill script</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Arch-and-macOS-playing-nice"><span class="toc-number">4.</span> <span class="toc-text">Arch and macOS, playing nice</span></a></li></ol>
+      </div>
+    
+  </span>
+</div>
+
+    
+    <div class="content index py4 ">
+        
+        <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header>
+    
+    <h1 class="posttitle p-name" itemprop="name headline">
+        My Dotfiles Setup: A Tale of Two Systems
+    </h1>
+
+
+
+    <div class="meta">
+      <span class="author p-author h-card" itemprop="author" itemscope itemtype="http://schema.org/Person">
+        <span class="p-name" itemprop="name">ayydany</span>
+      </span>
+      
+    <div class="postdate">
+      
+        <time datetime="2026-03-23T15:00:00.000Z" class="dt-published" itemprop="datePublished">23/03/2026</time>
+        
+      
+    </div>
+
+
+      
+  
+    <div class="article-reading-time">
+      3 min read
+    </div>
+
+
+      
+
+      
+    <div class="article-tag">
+        <i class="fa-solid fa-tag"></i>
+        <a class="p-category" href="/tags/automation/" rel="tag">automation</a>, <a class="p-category" href="/tags/dotfiles/" rel="tag">dotfiles</a>, <a class="p-category" href="/tags/thoughts/" rel="tag">thoughts</a>
+    </div>
+
+
+    </div>
+  </header>
+  
+
+  <div class="content e-content" itemprop="articleBody">
+    <h2 id="The-struggle-is-real"><a href="#The-struggle-is-real" class="headerlink" title="The struggle is real"></a>The struggle is real</h2><p>Juggling two computers was a bit of a pain. I had my Arch Linux workstation (KDE Plasma for the win) and a MacBook for when I actually needed to move around, and they felt like two complete strangers.</p>
+<p>I’d hop on the Mac, try a Zsh alias I had <em>just</em> made on Linux, and… command not found. Then I’d spend twenty minutes copying files over by hand like it was 2005. I had “final” config files scattered across random GitHub repos, and tbh it was a mess.</p>
+<h2 id="One-repo-for-everything"><a href="#One-repo-for-everything" class="headerlink" title="One repo for everything"></a>One repo for everything</h2><p>At some point I had enough. I didn’t need more repos, I needed a system. So I did what any self-respecting data freak would do and put everything in one place.</p>
+<p>Now I have a single <code>dotfiles</code> repository that handles everything. Instead of a giant pile of hidden files, it’s organized into packages and profiles, a bit like this:</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">dotfiles/</span><br><span class="line">├── packages/</span><br><span class="line">│   ├── arch-kde/</span><br><span class="line">│   │   └── zsh/</span><br><span class="line">│   ├── macos/</span><br><span class="line">│   │   └── zsh/</span><br><span class="line">│   └── shared/</span><br><span class="line">│       └── vim/</span><br><span class="line">└── install.py</span><br></pre></td></tr></table></figure>
+
+<p>The <code>shared</code> stuff is the best part. My Vim config doesn’t care what OS I’m on, so why should I manage it twice?</p>
+<h2 id="GNU-Stow"><a href="#GNU-Stow" class="headerlink" title="GNU Stow"></a>GNU Stow</h2><p>So how do these files actually get where they need to go? With GNU Stow.</p>
+<p>I know, it sounds like some dusty old server tool, but it works really well. It’s basically a symlink manager. You tell it where your config is and it “stows” it into your home directory. The system thinks the file is right there in <code>~/</code>, but the real one is sitting in my Git repo.</p>
+<p>A simple stow command looks like this:</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># Stow the zsh package into the home directory</span></span><br><span class="line">stow -t ~ zsh</span><br></pre></td></tr></table></figure>
+
+<p>And just like that my <code>.zshrc</code> is where it needs to be, and any change I make is tracked. No more copying stuff by hand, no more “config_v2_final_REALLY_FINAL.conf”.</p>
+<h3 id="The-overkill-script"><a href="#The-overkill-script" class="headerlink" title="The overkill script"></a>The overkill script</h3><p>Because I can’t just leave things simple, I wrote an <code>install.py</code> script that wraps around Stow. It’s a bit overkill. It uses multi-threading to check for conflicts and stow packages in parallel:</p>
+<img src="/2026/03/23/my-dotfiles-setup/install-parallel.svg" class="" title="Same simulation, all packages at once" alt="Same simulation, all packages at once">
+
+<p><em>The change to <code>install.py</code>, before and after.</em></p>
+<p>Why? Because waiting three seconds for a symlink is three seconds too long.</p>
+<p>It also keeps me honest by checking that my favourite tools are actually installed, stuff like <code>zoxide</code> (my replacement for <code>cd</code>), <code>thefuck</code> (for fixing typos) and <code>fzf</code>.</p>
+<h2 id="Arch-and-macOS-playing-nice"><a href="#Arch-and-macOS-playing-nice" class="headerlink" title="Arch and macOS, playing nice"></a>Arch and macOS, playing nice</h2><p>The tricky part was getting Arch and macOS to get along. I didn’t want a huge, messy <code>.zshrc</code> full of “if this is a Mac, do this” checks, that’s just trading one headache for another.</p>
+<p>So I use profiles. My <code>install.py</code> script (which I’m pretty proud of, badum-tssss) detects which machine I’m on and only stows the packages that belong there.</p>
+
+
+<p>Now it doesn’t matter if I’m at my desk on Arch or at a cafe with the MacBook, everything feels the same. My aliases work, my prompt is the same, and I can get back to work instead of fighting with my terminal.</p>
+<p>It took a bit of setup, but man, it was worth it. If you’re still copying configs by hand, do yourself a favour and check out Stow!</p>
+
+  </div>
+</article>
+
+
+
+        
+          <div id="footer-post-container">
+  <div id="footer-post">
+
+    <div id="nav-footer" style="display: none">
+      <ul>
+        
+  <li><a href="/">Home</a></li>
+
+  <li><a href="/projects/">Projects</a></li>
+
+  <li><a href="/writing/">Writing</a></li>
+
+  <li><a href="/about/">About</a></li>
+
+
+      </ul>
+    </div>
+
+    
+    
+      <div id="toc-footer" style="display: none">
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#The-struggle-is-real"><span class="toc-number">1.</span> <span class="toc-text">The struggle is real</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#One-repo-for-everything"><span class="toc-number">2.</span> <span class="toc-text">One repo for everything</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#GNU-Stow"><span class="toc-number">3.</span> <span class="toc-text">GNU Stow</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#The-overkill-script"><span class="toc-number">3.1.</span> <span class="toc-text">The overkill script</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Arch-and-macOS-playing-nice"><span class="toc-number">4.</span> <span class="toc-text">Arch and macOS, playing nice</span></a></li></ol>
+      </div>
+    
+
+    <div id="actions-footer">
+        <a id="menu" class="icon" href="#" onclick="$('#nav-footer').toggle();return false;"><i class="fa-solid fa-bars fa-lg" aria-hidden="true"></i> Menu</a>
+        
+          <a id="toc" class="icon" href="#" onclick="$('#toc-footer').toggle();return false;"><i class="fa-solid fa-list fa-lg" aria-hidden="true"></i> TOC</a>
+        
+        <a id="top" style="display:none" class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up fa-lg" aria-hidden="true"></i> Top</a>
+    </div>
+
+  </div>
+</div>
+
+        
+        
+          <footer id="footer">
+  <div class="footer-left">
+    Copyright &copy;
+    
+    
+    2019-2027
+    ayydany
+  </div>
+  
+</footer>
+
+        
+    </div>
+    <!-- styles -->
+
+
+ 
+  <link
+    rel="preload"
+    href="/lib/font-awesome/css/all.min.css"
+    as="style"
+    onload="this.onload=null;this.rel='stylesheet'"
+  />
+  <noscript
+    ><link
+      rel="stylesheet"
+      href="/lib/font-awesome/css/all.min.css"
+  /></noscript>
+
+
+    <!-- jquery -->
+
+  
+<script src="/lib/jquery/jquery.min.js"></script>
+
+
+
+
+
+<!-- clipboard -->
+
+  
+    
+<script src="/lib/clipboard/clipboard.min.js"></script>
+
+  
+
+
+<script src="/js/main.js"></script>
+
+<!-- search -->
+
+<!-- Baidu Analytics -->
+
+<!-- Cloudflare Analytics -->
+
+<!-- Disqus Comments -->
+
+<!-- utterances Comments -->
+
+
+</body>
+</html>

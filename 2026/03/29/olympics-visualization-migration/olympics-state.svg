@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="696" viewBox="0 0 1000 696" role="img" aria-label="Global variables before and a Zustand store after">
+<rect width="1000" height="696" rx="12" fill="#1e1e2e"/>
+<g font-family="JetBrains Mono, Fira Code, ui-monospace, Menlo, Consolas, monospace" font-size="16">
+<rect x="30" y="30" width="940" height="233" rx="8" fill="#181825"/>
+<text x="52" y="62" fill="#f38ba8">before: js/visualization.js</text>
+<text x="52" y="96" fill="#7f849c" xml:space="preserve">// global variables</text>
+<text x="52" y="121" fill="#cdd6f4" xml:space="preserve">var selectedNode = null,</text>
+<text x="52" y="146" fill="#cdd6f4" xml:space="preserve">    currentState = 0,</text>
+<text x="52" y="171" fill="#cdd6f4" xml:space="preserve">    countrySelection = [null, null, null, null],</text>
+<text x="52" y="196" fill="#cdd6f4" xml:space="preserve">    sportFilter = &quot;All&quot;,</text>
+<text x="52" y="221" fill="#cdd6f4" xml:space="preserve">    disciplineFilter = &quot;All&quot;,</text>
+<text x="52" y="246" fill="#7f849c" xml:space="preserve">    ...</text>
+<rect x="30" y="283" width="940" height="383" rx="8" fill="#181825"/>
+<text x="52" y="315" fill="#a6e3a1">after: src/stores/useYearStore.ts</text>
+<text x="52" y="349" fill="#cdd6f4" xml:space="preserve">const useYearStore = create&lt;YearState&gt;((set, get) =&gt; ({</text>
+<text x="52" y="374" fill="#cdd6f4" xml:space="preserve">  countrySelection: [&quot;FRA&quot;],</text>
+<text x="52" y="399" fill="#cdd6f4" xml:space="preserve">  selectedNode: null,</text>
+<text x="52" y="424" fill="#cdd6f4" xml:space="preserve">  currentState: 0,</text>
+<text x="52" y="449" fill="#cdd6f4" xml:space="preserve">  sportFilter: &quot;All&quot;,</text>
+<text x="52" y="474" fill="#cdd6f4" xml:space="preserve">  disciplineFilter: &quot;All&quot;,</text>
+<text x="52" y="499" fill="#7f849c" xml:space="preserve">  ...</text>
+<text x="52" y="524" fill="#cdd6f4" xml:space="preserve">  toggleCountry: (code, isCtrlKey = false) =&gt;</text>
+<text x="52" y="549" fill="#cdd6f4" xml:space="preserve">    set((state) =&gt; {</text>
+<text x="52" y="574" fill="#cdd6f4" xml:space="preserve">      if (isCtrlKey) {</text>
+<text x="52" y="599" fill="#cdd6f4" xml:space="preserve">        return { countrySelection: [code] };</text>
+<text x="52" y="624" fill="#cdd6f4" xml:space="preserve">      }</text>
+<text x="52" y="649" fill="#7f849c" xml:space="preserve">      ...</text>
+</g>
+</svg>
