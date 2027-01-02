@@ -49,11 +49,19 @@ The drill-down (Sport → Discipline → Event) and selecting multiple countries
 
 With Zustand there's now a `useYearStore` that handles all of it globally. I even added a Ctrl + Click on the map to quickly focus on a single country, which clears all the other selections.
 
+{% asset_img olympics-state.svg '"From global variables to a Zustand store" "From global variables to a Zustand store"' %}
+
+*The same state, before and after.*
+
 ## Tooltips with React portals
 
 The old version used `d3-tip`, which sometimes had buggy positioning. For the new one I built my own tooltip component using React Portals.
 
 It renders at the document body level, so it never gets cut off by a container. I also styled it with Catppuccin colors and added some rich HTML content, including the gold, silver and bronze medals (🥇🥈🥉) to match the original.
+
+{% asset_img olympics-tooltip.svg '"From d3-tip to a React portal" "From d3-tip to a React portal"' %}
+
+*Goodbye d3-tip.*
 
 ## Testing with Vitest
 

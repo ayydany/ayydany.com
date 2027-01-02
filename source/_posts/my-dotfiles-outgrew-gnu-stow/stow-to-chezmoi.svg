@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-label="Tangled dotfiles going through chezmoi into three profiles">
+<rect width="1000" height="430" rx="12" fill="#1e1e2e"/>
+<g font-family="JetBrains Mono, Fira Code, ui-monospace, Menlo, Consolas, monospace" font-size="20">
+<path d="M190 60C300 60 270 290 380 290S420 215 480 215" fill="none" stroke="#cba6f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190 122C300 122 270 146 380 146S420 215 480 215" fill="none" stroke="#89b4fa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190 184C300 184 270 352 380 352S420 215 480 215" fill="none" stroke="#a6e3a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190 246C300 246 270 208 380 208S420 215 480 215" fill="none" stroke="#fab387" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190 308C300 308 270 90 380 90S420 215 480 215" fill="none" stroke="#f5c2e7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190 370C300 370 270 262 380 262S420 215 480 215" fill="none" stroke="#f9e2af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="38" width="150" height="44" rx="8" fill="#313244"/>
+<text x="115" y="67" fill="#cba6f7" text-anchor="middle" xml:space="preserve">.zshrc</text>
+<rect x="40" y="100" width="150" height="44" rx="8" fill="#313244"/>
+<text x="115" y="129" fill="#89b4fa" text-anchor="middle" xml:space="preserve">.bashrc</text>
+<rect x="40" y="162" width="150" height="44" rx="8" fill="#313244"/>
+<text x="115" y="191" fill="#a6e3a1" text-anchor="middle" xml:space="preserve">.gitconfig</text>
+<rect x="40" y="224" width="150" height="44" rx="8" fill="#313244"/>
+<text x="115" y="253" fill="#fab387" text-anchor="middle" xml:space="preserve">kitty/</text>
+<rect x="40" y="286" width="150" height="44" rx="8" fill="#313244"/>
+<text x="115" y="315" fill="#f5c2e7" text-anchor="middle" xml:space="preserve">nvim/</text>
+<rect x="40" y="348" width="150" height="44" rx="8" fill="#313244"/>
+<text x="115" y="377" fill="#f9e2af" text-anchor="middle" xml:space="preserve">mpv/</text>
+<rect x="480" y="177" width="180" height="76" rx="8" fill="#45475a"/>
+<text x="570" y="222" fill="#cdd6f4" text-anchor="middle" xml:space="preserve" font-size="24">chezmoi</text>
+<path d="M660 215C710 215 700 95 756 95" fill="none" stroke="#f9e2af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M749 88L758 95L749 102" fill="none" stroke="#f9e2af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="766" y="65" width="194" height="60" rx="8" fill="#313244"/>
+<text x="863" y="102" fill="#f9e2af" text-anchor="middle" xml:space="preserve">linux-arch</text>
+<path d="M660 215C710 215 700 215 756 215" fill="none" stroke="#f5c2e7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M749 208L758 215L749 222" fill="none" stroke="#f5c2e7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="766" y="185" width="194" height="60" rx="8" fill="#313244"/>
+<text x="863" y="222" fill="#f5c2e7" text-anchor="middle" xml:space="preserve">darwin</text>
+<path d="M660 215C710 215 700 335 756 335" fill="none" stroke="#89b4fa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M749 328L758 335L749 342" fill="none" stroke="#89b4fa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="766" y="305" width="194" height="60" rx="8" fill="#313244"/>
+<text x="863" y="342" fill="#89b4fa" text-anchor="middle" xml:space="preserve">windows</text>
+</g>
+</svg>

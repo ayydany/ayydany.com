@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="496" viewBox="0 0 1000 496" role="img" aria-label="install.py before and after running the Stow simulations in parallel">
+<rect width="1000" height="496" rx="12" fill="#1e1e2e"/>
+<g font-family="JetBrains Mono, Fira Code, ui-monospace, Menlo, Consolas, monospace" font-size="16">
+<rect x="30" y="30" width="940" height="158" rx="8" fill="#181825"/>
+<text x="52" y="62" fill="#f38ba8">before: install.py, one package at a time</text>
+<text x="52" y="96" fill="#cdd6f4" xml:space="preserve">for pkg in packages:</text>
+<text x="52" y="121" fill="#cdd6f4" xml:space="preserve">    sim = simulate_package(stow_args, [], pkg, cwd)</text>
+<text x="52" y="146" fill="#cdd6f4" xml:space="preserve">    if sim.has_conflicts:</text>
+<text x="52" y="171" fill="#7f849c" xml:space="preserve">        ...</text>
+<rect x="30" y="208" width="940" height="258" rx="8" fill="#181825"/>
+<text x="52" y="240" fill="#a6e3a1">after: install.py, all at once</text>
+<text x="52" y="274" fill="#cdd6f4" xml:space="preserve">with concurrent.futures.ThreadPoolExecutor() as executor:</text>
+<text x="52" y="299" fill="#cdd6f4" xml:space="preserve">    future_to_pkg = {</text>
+<text x="52" y="324" fill="#cdd6f4" xml:space="preserve">        executor.submit(simulate_package, stow_args, [], pkg, cwd): pkg</text>
+<text x="52" y="349" fill="#cdd6f4" xml:space="preserve">        for pkg in packages</text>
+<text x="52" y="374" fill="#cdd6f4" xml:space="preserve">    }</text>
+<text x="52" y="399" fill="#cdd6f4" xml:space="preserve">    for future in concurrent.futures.as_completed(future_to_pkg):</text>
+<text x="52" y="424" fill="#cdd6f4" xml:space="preserve">        pkg = future_to_pkg[future]</text>
+<text x="52" y="449" fill="#7f849c" xml:space="preserve">        ...</text>
+</g>
+</svg>

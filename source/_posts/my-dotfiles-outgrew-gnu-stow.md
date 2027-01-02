@@ -19,7 +19,7 @@ Stow was still doing its tiny job perfectly. I had simply built a small configur
 
 Then I bought a Windows machine.
 
-{% asset_img stow-to-chezmoi.webp '"From Stow chaos to chezmoi profiles" "A tangle of GNU Stow symlinks being sorted into three clean chezmoi profiles for Arch, macOS, and Windows"' %}
+{% asset_img stow-to-chezmoi.svg '"From Stow chaos to chezmoi profiles" "A tangle of GNU Stow symlinks being sorted into three clean chezmoi profiles for Arch, macOS, and Windows"' %}
 
 *My tidy pile of symlinks had developed opinions about operating systems.*
 

@@ -53,14 +53,9 @@ And just like that my `.zshrc` is where it needs to be, and any change I make is
 
 Because I can't just leave things simple, I wrote an `install.py` script that wraps around Stow. It's a bit overkill. It uses multi-threading to check for conflicts and stow packages in parallel:
 
-```python
-with concurrent.futures.ThreadPoolExecutor() as executor:
-    futures = [
-        executor.submit(simulate_package, stow_args, action_args, pkg, cwd)
-        for pkg in packages
-    ]
-    # Wait for all simulations to finish...
-```
+{% asset_img install-parallel.svg '"Same simulation, all packages at once" "Same simulation, all packages at once"' %}
+
+*The change to `install.py`, before and after.*
 
 Why? Because waiting three seconds for a symlink is three seconds too long.
 
