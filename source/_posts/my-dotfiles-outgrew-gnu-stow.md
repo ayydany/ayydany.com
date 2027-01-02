@@ -1,18 +1,17 @@
 ---
-title: My dotfiles outgrew GNU Stow
-layout: post
+title: 'My dotfiles outgrew GNU Stow'
+date: 2026-07-28 09:54:46
 tags:
   - thoughts
   - automation
   - dotfiles
   - chezmoi
-date: 2026-07-28 09:54:46
+layout: post
 ---
 
+[GNU Stow](https://www.gnu.org/software/stow/) managed my dotfiles for years, and for most of that time it was exactly the right amount of software. Point it at a directory, get some symlinks, go outside.
 
-[GNU Stow](https://www.gnu.org/software/stow/) managed my dotfiles for years, and for most of that time it was exactly the right amount of software. Point it at a directory, receive some symlinks, go outside. Lovely.
-
-I wrote about that version in [My Dotfiles Setup: A Tale of Two Systems](https://ayydany.com/2026/03/23/my-dotfiles-setup/). At the time, one repository plus a shared profile felt like I had finally solved dotfiles forever. Future me had notes.
+I wrote about that version in [My Dotfiles Setup: A Tale of Two Systems](https://ayydany.com/2026/03/23/my-dotfiles-setup/). At the time, one repository plus a shared profile felt like I had finally solved dotfiles forever. I hadn't.
 
 My repository started with a `packages/` directory and a few profiles: one shared layer, one for my Arch desktop, and one for my work Mac. Then I added a Python installer because I kept forgetting the commands. The installer learned how to choose profiles, back up conflicts, verify links, and install packages from separate lists.
 
@@ -24,13 +23,13 @@ Then I bought a Windows machine.
 
 *My tidy pile of symlinks had developed opinions about operating systems.*
 
-Supporting it meant teaching my installer about PowerShell, Windows paths, [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/), [Scoop](https://scoop.sh/), and a fresh crop of exceptions. I could have kept going, but maintaining a homemade [chezmoi](https://www.chezmoi.io/) with fewer features than chezmoi felt like an odd hobby. I already have enough odd hobbies.
+Supporting it meant teaching my installer about PowerShell, Windows paths, [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/), [Scoop](https://scoop.sh/), and a fresh crop of exceptions. I could've kept going, but maintaining a homemade [chezmoi](https://www.chezmoi.io/) with fewer features than chezmoi felt like an odd hobby. I already have enough odd hobbies.
 
 ## What I wanted from the replacement
 
-I wanted one repository that could prepare all three machines without insisting they were secretly the same computer.
+I wanted one repository that could prepare all three machines without pretending they were the same computer.
 
-The Arch desktop should get KDE, Bash, Neovim, mpv, and the rest of my Linux clutter. The work Mac needs its own Zsh and Kitty files, Raycast scripts, and local work values that must never enter Git. Windows needs PowerShell, native scripts, and its own package managers. I share a file only after checking that it behaves on both systems. A tidy directory tree is not enough reason.
+The Arch desktop should get KDE, Bash, Neovim, mpv, and the rest of my Linux clutter. The work Mac needs its own Zsh and Kitty files, Raycast scripts, and local work values that must never enter Git. Windows needs PowerShell, native scripts, and its own package managers. I only share a file after checking that it behaves on both systems, a tidy directory tree isn't reason enough.
 
 Package installation also had to be optional and safe to repeat. If an application is already installed, the setup should leave it alone. I also wanted to stay close to normal chezmoi conventions. Future me should not need an archaeological dig to understand why `.zshrc` exists.
 
@@ -63,7 +62,7 @@ Most targets are regular files now. That is a change from Stow, but it is the ex
 
 ## Let the OS choose the profile
 
-My first chezmoi version still carried some baggage from the Stow setup. It asked whether the current machine was a work machine and mixed that answer with operating-system checks. It worked, but `workMachine = true` was a role wearing a cheap operating-system costume.
+My first chezmoi version still carried some baggage from the Stow setup. It asked whether the current machine was a work machine and mixed that answer with operating-system checks. It worked, but `workMachine = true` was describing a role when what mattered was the operating system.
 
 The current setup derives exactly one profile during `chezmoi init`:
 
@@ -78,7 +77,7 @@ anything else  -> stop with an error
 
 *One machine, one profile, and no accidental Arch configuration on Ubuntu.*
 
-Unsupported Linux distributions stop during initialization instead of quietly inheriting my Arch configuration. Computers are very good at following bad instructions with confidence, so I try not to give them any.
+Unsupported Linux distributions stop during initialization instead of quietly inheriting my Arch configuration. Computers will happily follow bad instructions, so I try not to give them any.
 
 Only one machine-local question remains:
 
@@ -94,7 +93,7 @@ This refactor also added one small migration step for existing machines. After p
 
 ## Shared on purpose
 
-I did not use the migration as an excuse to squeeze three operating systems into one enormous template. That sort of file begins with good intentions and ends with forty-seven `if` statements judging your life choices.
+I did not use the migration as an excuse to squeeze three operating systems into one enormous template. That sort of file starts with good intentions and ends with forty-seven `if` statements.
 
 The `.chezmoiignore.tmpl` file acts as an ownership map. Arch owns Linux-specific targets such as `.local`, `.codex`, `.gemini`, Bash, and most of `.config`. Darwin owns the work-Mac files, including Raycast scripts and its application configuration. Windows owns the PowerShell profile and native scripts.
 
@@ -108,7 +107,7 @@ Files shared by Arch and macOS have one direct source only when their contents a
 {{- end -}}
 ```
 
-Now I can look at the ignore file to see who owns a target, then open that profile's complete version. No template spelunking helmet required.
+Now I can look at the ignore file to see who owns a target, then open that profile's complete version.
 
 ## The Windows profile escaped the TODO list
 
@@ -147,7 +146,7 @@ Both paths are additive. They install missing entries but do not remove unlisted
 
 Windows follows the same idea. A PowerShell template installs exact Winget IDs, handles the Microsoft Store separately, and uses Scoop for its declared packages. It does not remove anything that happens to be absent from the list.
 
-I like this compromise. The repository can make a machine useful, but it does not appoint itself emperor of the operating system.
+I like this compromise. The repository can make a machine useful, but it doesn't take over the whole operating system.
 
 ## The migration mistake I nearly shipped
 
@@ -208,14 +207,14 @@ chezmoi cd
 
 The configuration migration itself behaved. Package provisioning reached the final three missing Arch packages, then stopped at the sudo password prompt. An automated session should not collect my password, so I reran the file migration with scripts excluded and finished the package step in a normal terminal.
 
-That boundary felt right. I can rerun the command safely, completed work stays completed, and the remaining manual step is obvious. Sudo can keep asking me directly.
+That felt right. I can rerun the command safely, completed work stays completed, and the remaining manual step is obvious. Sudo can keep asking me directly.
 
 ## Was it worth changing?
 
 For a single Linux machine with a dozen symlinks, I would still recommend Stow. It is small, predictable, and wonderfully boring.
 
-Mine had crossed that line quietly. It had profiles, conflict handling, verification, package provisioning, and a Python installer that was beginning to develop career ambitions. Adding Windows would only make my wrapper more important.
+Mine had quietly outgrown that. It had profiles, conflict handling, verification, package provisioning, and a Python installer that was beginning to develop career ambitions. Adding Windows would only make my wrapper more important.
 
-Chezmoi removed code I was responsible for and gave the differences between my machines a proper home. The repository now derives a strict platform profile, rejects unsupported systems, keeps full variants together, and provisions packages through each platform's native tools.
+With chezmoi I have less code of my own to maintain, and the differences between my machines have a proper home. The repository now derives a strict platform profile, rejects unsupported systems, keeps full variants together, and provisions packages through each platform's native tools.
 
-The result is less clever than my old setup. Good. On the next machine I install chezmoi, initialize the repository, inspect the diff, and apply it. Then I can get on with the important work, such as spending two hours adjusting a terminal theme by one shade of purple.
+The result is less clever than my old setup, which is good. On the next machine I install chezmoi, initialize the repository, inspect the diff, and apply it. Then I can get on with the important work, such as spending two hours adjusting a terminal theme by one shade of purple.

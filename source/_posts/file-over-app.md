@@ -15,13 +15,13 @@ The idea isn't mine. It comes from [Steph Ango](https://stephango.com/), who hel
 
 If you want the things you make to last, they have to be files you control, in formats that are easy to retrieve and read. Apps come and go. In Ango's words, "Apps are ephemeral, but your files have a chance to last."
 
-The essay reaches for hieroglyphs: what was carved matters far more than the chisel. It also applies the rule to Obsidian itself. Ango calls it a delusion to think the app will last forever, and says the plain text files are the part designed to last. I like a philosophy that is willing to bury its own author's product.
+The essay reaches for hieroglyphs: what was carved matters far more than the chisel. It also applies the rule to Obsidian itself. Ango calls it a delusion to think the app will last forever, and says the plain text files are the part designed to last. I like that it's willing to say that about its own author's product.
 
 It is also a request to the people who make tools: accept that your software is temporary, and let people own their data.
 
 ## My version
 
-My twist is less noble. I love apps. I love dashboards, automations and scripts that fill things in for me. I am never going to sit in front of a folder of bare text files, feeling pure.
+My version is less noble, I love apps. I love dashboards, automations and scripts that fill things in for me. I am never going to sit in front of a folder of bare text files, feeling pure.
 
 So the way I read it is "file *under* app". Build whatever you like on top, as long as the thing underneath still makes sense after you delete everything above it.
 
@@ -41,9 +41,9 @@ playtime_hours: 1.7
 
 Any text editor opens that, and you don't need a manual to guess what `playtime_hours` means.
 
-The dashboards on top are another story. They are built with DataviewJS and Bases, and without Obsidian they stop being dashboards. I'd lose the cards, the tables and a fair number of evenings. I would not lose a single game, date or rating, because none of them live in the dashboard.
+The dashboards on top are another story. They are built with DataviewJS and Bases, and without Obsidian they stop being dashboards. I'd lose the cards, the tables and a fair number of evenings. But I wouldn't lose a single game, date or rating, because none of them live in the dashboard.
 
-That's the line I care about. A view can be disposable. The data can't.
+That's the line I care about, a view can be disposable but the data can't.
 
 ## It isn't only notes
 
@@ -57,7 +57,7 @@ Plain files don't make you immune.
 
 Obsidian's `[[wikilinks]]` and image embeds aren't standard Markdown, which is why my sync script has to translate them before the site understands them. My frontmatter only means something consistent if I keep the property names consistent. And a DataviewJS script is a plain text file too, but being able to read it in 2060 is very different from being able to run it.
 
-So "it's all text" is where the question starts. The better one is whether the text still makes sense by itself.
+So "it's all text" isn't enough, the text also has to make sense by itself.
 
 ## What I ask before adopting a tool
 
@@ -65,6 +65,6 @@ So "it's all text" is where the question starts. The better one is whether the t
 - Can I open it with something else?
 - If the tool vanishes, do I lose information or only convenience?
 
-Losing convenience is annoying. I can rebuild it, and knowing me, I'd enjoy that far too much. Lost information stays lost.
+Losing convenience is annoying, but I can rebuild it (and knowing me, I'd enjoy that far too much). Lost information stays lost.
 
 Read [Ango's essay](https://stephango.com/file-over-app). Then pick the app you'd miss most and run the delete test on it.

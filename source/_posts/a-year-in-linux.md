@@ -1,15 +1,15 @@
 ---
-title: A Year in Linux
-layout: post
+title: 'A Year in Linux'
 date: 2025-01-27 18:39:43
-tags: 
-  - thoughts 
+tags:
+  - thoughts
   - linux
+layout: post
 ---
 
 ## It's Been a Year
 
-So, my last post was about me switching to Linux for a couple of reasons, to be honest. One reason was to embrace my inner hipster and try something new. Another reason was the recent Microsoft recall news. I always thought the switch would be pretty difficult, but it's been over a year now, and I barely use Windows anymore—mostly just for gaming.
+So, my last post was about me switching to Linux for a couple of reasons. One reason was to embrace my inner hipster and try something new. Another reason was the recent Microsoft recall news. I always thought the switch would be pretty difficult, but it's been over a year now, and I barely use Windows anymore, mostly just for gaming.
 
 ## My Journey with Linux
 
@@ -19,11 +19,11 @@ When I wrote that last post, I was a total newbie. I didn't even mention what de
 
 ### Why I Love KDE Plasma
 
-KDE Plasma has been a blast! Quite literally—it's very customizable, fast, and supports Wayland quite well in the latest Plasma versions. Honestly, it's so easy to use, but I'm probably a bit biased. I'm relatively tech-savvy, so some things might be more obvious to me than to the average user. Still, for example, SteamOS is using KDE as a basis, and that's a pretty broad consumer item. Of course, 90% of the users probably don't even explore the Linux environment, but it does mean something.
+KDE Plasma has been a blast! It's very customizable, fast, and supports Wayland quite well in the latest Plasma versions. Honestly, it's so easy to use, but I'm probably a bit biased. I'm relatively tech-savvy, so some things might be more obvious to me than to the average user. Still, for example, SteamOS is using KDE as a basis, and that's a pretty broad consumer item. Of course, 90% of the users probably don't even explore the Linux environment, but it does mean something.
 
 ## Discovering Obsidian
 
-Another thing I've been very hooked on this past year is Obsidian—the note-taking app.
+Another thing I've been very hooked on this past year is Obsidian, the note-taking app.
 
 ### Why Obsidian Works for Me
 
@@ -41,8 +41,8 @@ I have this table that is built automatically for every completed game. A couple
 
 ### How I Organize My Game Data
 
-This is what I have stored for each game individually. I primarily keep track of important dates—when I started playing, when I finished it, and when I completed it. I also keep track of a personal score, just to stay organized. Some important links are added as well, like trophy guides. The rest is added automatically by QuickAdd with a custom script to scrape metadata from IGDB.
+This is what I have stored for each game individually. I primarily keep track of important dates: when I started playing, when I finished it, and when I completed it. I also keep track of a personal score, just to stay organized. Some important links are added as well, like trophy guides. The rest is added automatically by QuickAdd with a custom script to scrape metadata from IGDB.
 
-## Conclusion
+## So, one year in
 
 Overall, it's been an exciting year with Linux, and I don't see myself switching back anytime soon!
