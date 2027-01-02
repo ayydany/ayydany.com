@@ -16,13 +16,13 @@ I've always had this thing with deep sea and what lurks beneath, so since the fi
 
 ## DID I LIKE IT?
 
-Hell yes! In general, it was a quite nice experience, but in the beginning I got to admit I was so lost, on what to do next, etc. I have to admit i had to resort to some sort of "next goal" to get me going in some spots, while trying to spoil the least possible. This made the experience must more enjoyable I think, otherwise It would have been a much more obtuse progression (I think!). My play time ended then being a bit on the lower end, but I can at least say it was fun all the way through.
+Hell yes! In general, it was a quite nice experience, but in the beginning I got to admit I was so lost on what to do next, etc. I have to admit I had to resort to some sort of "next goal" to get me going in some spots, while trying to spoil the least possible. This made the experience much more enjoyable I think, otherwise it would have been a much more obtuse progression (I think!). My play time ended then being a bit on the lower end, but I can at least say it was fun all the way through.
 
 {% asset_img screenshot_time.png time %}
 
-Well some parts were quite hard. Without spoiling anything some endgame locations and goals get a bit harder than the rest of the experience, and if you don't come prepared for it could set you back quite a bit, with leaving your stuff on that said location, and having to retrieved requires said stuff. I didn't come through this, but I was so nervous it would happen.
+Well some parts were quite hard. Without spoiling anything some endgame locations and goals get a bit harder than the rest of the experience, and if you don't come prepared for it could set you back quite a bit, with leaving your stuff on that said location, and having to retrieve said stuff. I didn't go through this, but I was so nervous it would happen.
 
-Other than that I also loved the base building aspect, even though I think it could've had been expanded to create a real kind of base/factory. Underwater *Factorio* maybe? There were some limitations with the freedom of building, which sometimes didn't allow me to build exactly what I wanted, but it was close enough. You couldn't really decorate it as well, since most of the stuff was just in a dropped off state, always showing that annoying **Pickup** prompt. But just FYI, this aspect of the game isn't really explained to the player, or I'm just dumb/not paying attention. When I was trying the tools I then discovered that I could make new pods, which then allowed me to go on and discover you can literally make a base.
+Other than that I also loved the base building aspect, even though I think it could've been expanded to create a real kind of base/factory. Underwater *Factorio* maybe? There were some limitations with the freedom of building, which sometimes didn't allow me to build exactly what I wanted, but it was close enough. You couldn't really decorate it as well, since most of the stuff was just in a dropped off state, always showing that annoying **Pickup** prompt. But just FYI, this aspect of the game isn't really explained to the player, or I'm just dumb/not paying attention. When I was trying the tools I then discovered that I could make new pods, which then allowed me to go on and discover you can literally make a base.
 
 {% asset_img mushroom.webp time %}
 

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="546" viewBox="0 0 1000 546" role="img" aria-label="A d3-tip tooltip before and a React portal after">
+<rect width="1000" height="546" rx="12" fill="#1e1e2e"/>
+<g font-family="JetBrains Mono, Fira Code, ui-monospace, Menlo, Consolas, monospace" font-size="16">
+<rect x="30" y="30" width="940" height="183" rx="8" fill="#181825"/>
+<text x="52" y="62" fill="#f38ba8">before: js/bubblechart.js</text>
+<text x="52" y="96" fill="#cdd6f4" xml:space="preserve">const tip = d3.tip()</text>
+<text x="52" y="121" fill="#cdd6f4" xml:space="preserve">    .attr(&#x27;class&#x27;, &#x27;d3-tip&#x27;)</text>
+<text x="52" y="146" fill="#cdd6f4" xml:space="preserve">    .offset([-15, 0])</text>
+<text x="52" y="171" fill="#cdd6f4" xml:space="preserve">    .html(d =&gt; &quot;&lt;center&gt;&quot; + d[currentFilterKeyword] + &quot;&lt;/center&gt;&quot; + &quot;&lt;br&gt;&quot; +</text>
+<text x="52" y="196" fill="#7f849c" xml:space="preserve">    ...</text>
+<rect x="30" y="233" width="940" height="283" rx="8" fill="#181825"/>
+<text x="52" y="265" fill="#a6e3a1">after: src/components/Tooltip.tsx</text>
+<text x="52" y="299" fill="#cdd6f4" xml:space="preserve">return ReactDOM.createPortal(</text>
+<text x="52" y="324" fill="#cdd6f4" xml:space="preserve">  &lt;div</text>
+<text x="52" y="349" fill="#cdd6f4" xml:space="preserve">    className={`custom-tooltip ${show ? &#x27;show&#x27; : &#x27;&#x27;}`}</text>
+<text x="52" y="374" fill="#cdd6f4" xml:space="preserve">    style={{ left: x + 12, top: y - 12 }}</text>
+<text x="52" y="399" fill="#cdd6f4" xml:space="preserve">  &gt;</text>
+<text x="52" y="424" fill="#cdd6f4" xml:space="preserve">    &lt;div className=&quot;tooltip-inner&quot; dangerouslySetInnerHTML={{ __html: content }} /&gt;</text>
+<text x="52" y="449" fill="#cdd6f4" xml:space="preserve">  &lt;/div&gt;,</text>
+<text x="52" y="474" fill="#cdd6f4" xml:space="preserve">  document.body</text>
+<text x="52" y="499" fill="#cdd6f4" xml:space="preserve">);</text>
+</g>
+</svg>

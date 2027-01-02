@@ -8,7 +8,7 @@ tags:
 
 Back in {% post_link a-year-in-linux 'A Year in Linux' %}, Obsidian got a small section near the end. The idea was simple: keep as little as possible in my head and jot everything else down. The showpiece was a table of every game I'd finished, filled in by QuickAdd and a script that pulls metadata from IGDB.
 
-That table was only the start. Once the games were in, I saw the potential of having most of my life documented and properly structured. More QuickAdd automation came next, then Bases, and finally dashboards built with DataviewJS. Somewhere along the way, a simple note-taking app turned into a whole app. A perfectly normal thing to do with a note-taking app. Probably.
+That table was only the start. Once the games were in, I saw the potential of having most of my life documented and properly structured. More QuickAdd automation came next, then Bases, and finally dashboards built with DataviewJS. Somewhere along the way, a simple note-taking app turned into a whole app. Perfectly normal, probably.
 
 One thing never changed: it's all plain files. [File over app](https://stephango.com/file-over-app) is a philosophy about preserving what you make for the future. Obsidian is built on it, and I follow it fully. The dashboards and automations sit on top, but underneath it's just Markdown and frontmatter.
 
@@ -72,7 +72,7 @@ Atlas is for things with a status, like media and trips: they start, progress an
 
 The structure started life as [Johnny Decimal](https://johnnydecimal.com/). If you haven't come across it: areas get a range of ten, categories inside an area get their own number, and every item gets an ID. In my vault that meant `30 Atlas`, categories from `31` to `39` inside it, and notes numbered like `31.01`.
 
-It looked tidy, but it clashed with how I actually wanted to organise my files. The numbers didn't give me anything a good folder name couldn't, and the fixed slots limited what folders I could have and where they could go. `31.01` is a great name for a filing cabinet and a terrible name for a note about a video game.
+It looked tidy, but it clashed with how I actually wanted to organise my files. The numbers didn't give me anything a good folder name couldn't, and the fixed slots limited what folders I could have and where they could go. `31.01` works for a filing cabinet, not so much for a note about a video game.
 
 So I loosened it, and over the last year the setup has changed a lot. The numbers are gone everywhere except the top level. Subfolders and notes get plain, descriptive names: `Gaming` rather than `31 Gaming`, and `Metroid Dread` rather than something like `31.04 Metroid Dread`.
 
@@ -128,7 +128,7 @@ rating:
 
 *The cards are just frontmatter in nicer clothes.*
 
-It didn't always work like that. Status used to be a folder change. Under Gaming I had a `Wishlist` folder, a `Backlog` folder and a `Completed` folder, and notes moved between them as their state changed. A game's whole life story was a series of drag-and-drops. Once status became a property, the drag-and-drops stopped.
+It didn't always work like that. Status used to be a folder change. Under Gaming I had a `Wishlist` folder, a `Backlog` folder and a `Completed` folder, and notes moved between them as their state changed. Once status became a property, all that dragging and dropping stopped.
 
 ### A trip
 
@@ -170,4 +170,4 @@ After that, the rough plan is:
 - Bases and data
 - Mobile and CSS
 
-The order is flexible, which is a polite way of saying I haven't decided yet.
+The order is flexible, as in I haven't decided yet.
